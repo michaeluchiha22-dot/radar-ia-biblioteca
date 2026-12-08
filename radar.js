@@ -254,7 +254,7 @@ function showItem(id) {
   const links = [...item.attachments, ...item.links].map((resource) => {
     const link = externalLink(resource.url);
     const label = textElement("span", resource.title);
-    if (resource.access === "private") label.append(textElement("span", "Acceso privado", "access-label"));
+    if (resource.access === "private") label.append(" ", textElement("span", "Acceso privado", "access-label"));
     const host = resource.host || new URL(resource.url).hostname;
     link.append(label, textElement("small", host.replace(/^www\./, "")));
     const li = textElement("li");
@@ -335,7 +335,7 @@ function bind() {
 }
 
 async function start() {
-  const response = await fetch("./catalogo-publico.json?v=3");
+  const response = await fetch("./catalogo-publico.json?v=4");
   if (!response.ok) throw new Error("Catálogo no disponible");
   const catalog = await response.json();
   items = catalog.items;
