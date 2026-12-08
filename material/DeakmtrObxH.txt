@@ -1,0 +1,10 @@
+Concat para edición de clips
+
+La primera sesión trata la creación de videos de YouTube sin aparecer en cámara. La segunda se dedica a miniaturas creadas con IA.
+
+Reel original: https://www.instagram.com/p/DeakmtrObxH/
+
+Enlaces de referencia
+- Sitio mostrado en el reel: https://concatenate.pages.dev/
+- Clase de YouTube: https://www.youtube.com/live/T-DVH4JkggM
+- Clase de miniaturas con IA: https://www.youtube.com/live/L0y056IljYs

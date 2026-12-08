@@ -10,8 +10,8 @@
   <meta property="og:description" content="Explora 153 reels de IA, organizados en siete categorías, y encuentra los recursos de cada ficha.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://www.instagram.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Radar IA · Biblioteca de reels</title>
-  <link rel="stylesheet" href="./radar.css?v=3">
-  <script defer src="./radar.js?v=4"></script>
+  <link rel="stylesheet" href="./radar.css?v=5">
+  <script defer src="./radar.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#explorar">Ir al catálogo</a>
@@ -72,7 +72,7 @@
           <label class="select">
             <span class="sr-only">Disponibilidad del recurso</span>
             <select id="status">
-              <option value="">Todos los recursos</option><option value="enlaces">Con enlaces</option>
+              <option value="">Todos los recursos</option><option value="enlaces">Con enlace público</option>
               <option value="recibidos">Material recibido</option>
               <option value="pago">De pago</option><option value="creador">Se pide al creador</option>
               <option value="reel">Solo el reel</option>
@@ -137,7 +137,12 @@
           </section>
           <h3 id="resources-title">Recursos de la ficha</h3>
           <ul id="links" class="resource-list"></ul>
-          <p id="private-note" class="evidence-caption" hidden>Los accesos privados se abren con la cuenta de Google que tiene acceso a la biblioteca guardada.</p>
+          <p id="restricted-resource-note" class="evidence-caption" hidden>El material original de esta ficha requiere acceso privado.</p>
+          <details id="private-resources" class="evidence private-resources" hidden>
+            <summary>Accesos privados</summary>
+            <p class="evidence-caption">Estos enlaces abren con la cuenta autorizada en Google Drive.</p>
+            <ul id="private-links" class="resource-list"></ul>
+          </details>
           <p id="cta" hidden></p>
         </section>
       </div>

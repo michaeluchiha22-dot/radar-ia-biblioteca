@@ -143,8 +143,9 @@ dialog::backdrop { background: #090c09bf; backdrop-filter: blur(4px); }
 .resource-list a:hover { color: var(--lime); }
 .resource-list a span { overflow-wrap: anywhere; }
 .resource-list small { flex-shrink: 0; font-size: .82rem; }
-.access-label { margin-left: .5rem; color: var(--lime); font-size: .75rem; white-space: nowrap; }
-#private-note { margin-top: .65rem; }
+.private-resources { margin-top: .75rem; }
+.private-resources .resource-list { padding: 0 .75rem .35rem; }
+.private-resources .resource-list li:last-child a { border-bottom: 0; }
 .toast { position: fixed; z-index: 9; inset: auto 1rem 1rem auto; border: 1px solid #617b51; border-radius: .65rem; background: #293d22; color: var(--text); padding: .64rem .9rem; }
 @media (max-width: 1120px) {
   .shell { width: calc(100% - 48px); }

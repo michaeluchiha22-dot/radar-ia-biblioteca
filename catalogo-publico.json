@@ -278,7 +278,7 @@
       "screenText": "[001.2 s]\nHow!\n\ninteracuc\n\nbs\n\nsq $\n\n=\n\nA\n\n<—\n\n=\n\n48\n\nbel\n\n(= Fe\n\nOt in\n\n- [ome\n\n[017.3 s]\nSR\n\n=\n\nSU:\n\nie ecg:\n\nee\n\nUpload the first frame\n\n[034.5 s]\nyr\n\n—\n\nAO\n\nand set up cursor interaction\n\nSSS",
       "screenKind": "ocr",
       "tags": [],
-      "status": "creador",
+      "status": "enlaces",
       "received": true,
       "attachments": [
         {
@@ -289,7 +289,13 @@
       ],
       "cta": "CapCut",
       "note": "",
-      "links": []
+      "links": [
+        {
+          "title": "Guía pública de CapCut para ChatGPT",
+          "url": "https://www.capcut.com/es-es/resource/how-to-use-capcut-in-chatgpt",
+          "host": "www.capcut.com"
+        }
+      ]
     },
     {
       "id": "Dgl8ILXtnG_",
@@ -725,7 +731,7 @@
       "screenText": "[000.7 s]\nq\n\ner\n\niF 4\n\n[010.5 s]\nDovox\n\nELETRICA\n\nMOBILIDADE\n\ne\n\nLE 4\n\n[021.0 s]\nMove Different.",
       "screenKind": "ocr",
       "tags": [],
-      "status": "creador",
+      "status": "enlaces",
       "received": true,
       "attachments": [
         {
@@ -736,7 +742,13 @@
       ],
       "cta": "GUIA",
       "note": "",
-      "links": []
+      "links": [
+        {
+          "title": "HyperFrames · repositorio oficial de la herramienta mostrada",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "host": "github.com"
+        }
+      ]
     },
     {
       "id": "DgkWfsxOCfk",
@@ -840,14 +852,14 @@
           "access": "private"
         },
         {
-          "title": "Índice de la masterclass · Markdown",
-          "url": "https://drive.google.com/file/d/1vVHnz4jzdeNmtOsLZKwuMzEGjOgEfx5l/view",
-          "access": "private"
-        },
-        {
           "title": "Curso de SEO local · Enlace original",
           "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.8bzuppm1ja5t",
           "access": "private"
+        },
+        {
+          "title": "Índice público de la masterclass · TXT",
+          "url": "./material/DgkybDZBTSQ.txt",
+          "access": "note"
         }
       ],
       "cta": "NEGOCIO",
@@ -1227,11 +1239,6 @@
           "title": "Rensei · Pack completo para descargar en Drive",
           "url": "https://drive.google.com/drive/folders/1b8jtqlIuJl2-RCGSEyoBiJzyMeM7sAF-",
           "access": "original"
-        },
-        {
-          "title": "Enlace original de Rensei",
-          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.qbz3f9fqhqf0",
-          "access": "private"
         }
       ],
       "cta": "SFX",
@@ -1695,9 +1702,9 @@
       "received": true,
       "attachments": [
         {
-          "title": "Inventario de los 25 plugins · Markdown",
-          "url": "https://drive.google.com/file/d/1CeBWWUBd7F0xFmyLSUtOi1X_P1TrSAtf/view",
-          "access": "private"
+          "title": "Inventario público de los 25 plugins · TXT",
+          "url": "./material/DgZyJxLTl4r.txt",
+          "access": "note"
         }
       ],
       "cta": "VEINTICINCO",
@@ -2555,13 +2562,7 @@
       ],
       "status": "enlaces",
       "received": true,
-      "attachments": [
-        {
-          "title": "Guía de siete herramientas · PDF",
-          "url": "https://drive.google.com/file/d/1xJFJVOsZ-fkOdc-4cjMsvPpK5AnwTBx_/view",
-          "access": "private"
-        }
-      ],
+      "attachments": [],
       "cta": "CLAUDE",
       "note": "",
       "links": [
@@ -2569,6 +2570,11 @@
           "title": "Fuente de Chanti",
           "url": "https://github.com/devch-tech/chanti-docs/blob/main/claude-code/guia-7-herramientas-claude-code.pdf",
           "host": "github.com"
+        },
+        {
+          "title": "Descargar el PDF original de Chanti",
+          "url": "https://raw.githubusercontent.com/devch-tech/chanti-docs/main/claude-code/guia-7-herramientas-claude-code.pdf",
+          "host": "raw.githubusercontent.com"
         }
       ]
     },
@@ -2961,9 +2967,9 @@
       "received": true,
       "attachments": [
         {
-          "title": "Ficha de la guía de edición · Markdown",
-          "url": "https://drive.google.com/file/d/1AHTUKjowZ1tCQ1TtTTuT7BPkaoLHdR2w/view",
-          "access": "private"
+          "title": "Ficha pública de la guía de edición · TXT",
+          "url": "./material/Dfdc4fRSg9O.txt",
+          "access": "note"
         }
       ],
       "cta": "GUIA",
@@ -3427,9 +3433,9 @@
       "received": true,
       "attachments": [
         {
-          "title": "Lista de nueve repositorios · Markdown",
-          "url": "https://drive.google.com/file/d/1UW1EoZjygz0V86H00nqwTHQ5WHgdGYW-/view",
-          "access": "private"
+          "title": "Índice público de los nueve repositorios · TXT",
+          "url": "./material/Df5EOoEsgzf.txt",
+          "access": "note"
         }
       ],
       "cta": "GITHUB",
@@ -3706,13 +3712,7 @@
       "tags": [],
       "status": "enlaces",
       "received": true,
-      "attachments": [
-        {
-          "title": "Abrir los 5 enlaces originales de entrega",
-          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.obm2jj223jaw",
-          "access": "private"
-        }
-      ],
+      "attachments": [],
       "cta": "UI",
       "note": "",
       "links": [
@@ -4204,9 +4204,9 @@
       "received": true,
       "attachments": [
         {
-          "title": "Ficha de la clase y el regalo · Markdown",
-          "url": "https://drive.google.com/file/d/1LQ2Y1THy_bQCn8PKEG1q2wvW3p04a_Uj/view",
-          "access": "private"
+          "title": "Ficha pública de la clase y la sesión extra · TXT",
+          "url": "./material/DeakmtrObxH.txt",
+          "access": "note"
         }
       ],
       "cta": "CLASE",

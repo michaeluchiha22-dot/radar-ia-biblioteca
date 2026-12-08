@@ -1,0 +1,34 @@
+Colección de 25 plugins de Claude Code
+
+Listado de repositorios presentados por Antón, con el reel y la guía de referencia.
+
+Reel original: https://www.instagram.com/p/DgZyJxLTl4r/
+
+Enlaces de referencia
+- Los cinco del reel relacionado: https://www.instagram.com/p/DgngFCPhMM9/
+- Lista de 25 plugins: https://aicolega.com/es/guias/mejores-plugins-claude-code-gratis/
+- Ponytail: https://github.com/DietrichGebert/ponytail
+- Unslop: https://github.com/avivgerz-hue/unslop
+- Elephant-Goldfish Model: https://github.com/google/elephant-goldfish-model
+- Agent Reach: https://github.com/Panniantong/Agent-Reach
+- Claude Code Setup: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup
+- claude-mem: https://github.com/thedotmack/claude-mem
+- i-have-adhd: https://github.com/ayghri/i-have-adhd
+- marketingskills: https://github.com/coreyhaines31/marketingskills
+- agents: https://github.com/wshobson/agents
+- lemo-opuscar: https://github.com/lemomo-ai/lemo-opuscar
+- pixelfx: https://github.com/patch-gg/pixelfx
+- autoharness: https://github.com/tigerless-labs/autoharness
+- universal-modder: https://github.com/rehan-remade/universal-modder
+- harness: https://github.com/revfactory/harness
+- floorplan: https://github.com/haydenschmitty/floorplan
+- fast-anything: https://github.com/EL4CTEO/fast-anything
+- scroll-craft: https://github.com/nateherkai/scroll-craft
+- terminal-browser: https://github.com/zenbu-labs/terminal-browser
+- design-extract: https://github.com/Manavarya09/design-extract
+- claude-octopus: https://github.com/nyldn/claude-octopus
+- vibe-wise: https://github.com/nykooi1/vibe-wise
+- notfair-plugin: https://github.com/nowork-studio/notfair-plugin
+- arscontexta: https://github.com/agenticnotetaking/arscontexta
+- pro-workflow: https://github.com/rohitg00/pro-workflow
+- cc-safety-net: https://github.com/kenryu42/cc-safety-net

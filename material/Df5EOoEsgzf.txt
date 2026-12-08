@@ -1,0 +1,16 @@
+Nueve apps con alternativa de código abierto
+
+Lista de nueve alternativas abiertas a aplicaciones de video, SEO, voz, organización, agenda, soporte y grabación.
+
+Reel original: https://www.instagram.com/p/Df5EOoEsgzf/
+
+Enlaces de referencia
+- Open Higgsfield en GitHub: https://github.com/wide-trace/open-higgsfield
+- OpenSEO en GitHub: https://github.com/every-app/open-seo
+- Chatterbox: https://github.com/resemble-ai/chatterbox
+- AppFlowy: https://github.com/AppFlowy-IO/AppFlowy
+- Handy: https://github.com/cjpais/Handy
+- Plane: https://github.com/makeplane/plane
+- Cal.com: https://github.com/calcom/cal.com
+- Chatwoot: https://github.com/chatwoot/chatwoot
+- Cap: https://github.com/CapSoftware/Cap
