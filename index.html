@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101210">
+  <meta name="description" content="Explora 153 reels de inteligencia artificial con sus guías, herramientas y repositorios.">
+  <meta property="og:title" content="Radar IA · Biblioteca de reels">
+  <meta property="og:description" content="Explora 153 reels de IA, organizados en siete categorías, y encuentra los recursos de cada ficha.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://www.instagram.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Radar IA · Biblioteca de reels</title>
+  <link rel="stylesheet" href="./radar.css">
+  <script defer src="./radar.js"></script>
+</head>
+<body>
+  <a class="skip" href="#explorar">Ir al catálogo</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Radar<span class="brand-ia">IA</span></a>
+      <nav class="top-actions" aria-label="Navegación">
+        <button class="top-action" data-mode="explorar">Explorar</button>
+        <button class="top-action" id="favorites" aria-pressed="false">Guardados <span id="favorite-total"></span></button>
+        <button id="share-site" class="button">Compartir</button>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Biblioteca de reels</p>
+        <h1 id="hero-title">Ideas para<br><em>crear con IA.</em></h1>
+        <p class="intro">Explora reels, herramientas y guías por tema. Abre una ficha para ver el video original y encontrar sus recursos.</p>
+        <div class="hero-actions">
+          <button class="button primary" data-mode="explorar">Explorar fichas</button>
+          <a class="text-link" href="./catalogo-publico.json" download="radar-ia-catalogo.json">Descargar catálogo</a>
+        </div>
+      </div>
+      <aside class="feature" aria-label="Ficha destacada">
+        <div class="radar" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+        <p class="eyebrow">Ficha destacada</p>
+        <div>
+          <h2>25 plugins para<br>Claude Code</h2>
+          <p>Planificación, memoria, diseño y video en una guía.</p>
+          <button class="button feature-play" id="feature"><span aria-hidden="true" class="triangle"></span> Ver reel y recursos</button>
+        </div>
+      </aside>
+    </section>
+    <div class="stats" aria-label="Resumen del catálogo">
+      <span><strong id="stat-reels">153</strong> reels</span>
+      <span><strong id="stat-categories">7</strong> categorías</span>
+      <span><strong id="stat-links">—</strong> enlaces</span>
+      <time datetime="2026-12-08">Actualizado el 8 dic 2026</time>
+    </div>
+    <section class="catalog" id="explorar" aria-label="Explorar la biblioteca" tabindex="-1">
+      <aside class="side">
+        <p id="category-label">Categorías</p>
+        <nav id="categories" aria-labelledby="category-label"></nav>
+      </aside>
+      <section class="workspace" aria-labelledby="results-title">
+        <div class="section-head">
+          <h2 id="results-title">Todos los reels</h2>
+          <p id="results-count" role="status">Cargando catálogo…</p>
+        </div>
+        <div class="filters">
+          <label class="search">
+            <span class="loupe" aria-hidden="true"></span>
+            <span class="sr-only">Buscar en el catálogo</span>
+            <input type="search" id="search" placeholder="Busca una herramienta o un tema" autocomplete="off">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <label class="select">
+            <span class="sr-only">Disponibilidad del recurso</span>
+            <select id="status">
+              <option value="">Todos los recursos</option><option value="enlaces">Con enlaces</option>
+              <option value="pago">De pago</option><option value="creador">Se pide al creador</option>
+              <option value="reel">Solo el reel</option>
+            </select>
+          </label>
+          <label class="select">
+            <span class="sr-only">Orden de resultados</span>
+            <select id="sort">
+              <option value="catalogo">Orden del catálogo</option><option value="titulo">Título A–Z</option>
+              <option value="enlaces">Más enlaces</option>
+            </select>
+          </label>
+        </div>
+        <div id="grid" class="grid" aria-busy="true"></div>
+        <div id="empty" class="empty" hidden>
+          <h3 id="empty-title">No hay fichas con esos filtros</h3>
+          <p id="empty-message">Prueba con otro tema o vuelve al catálogo.</p>
+          <button id="reset" class="button">Ver todos los reels</button>
+        </div>
+        <button id="more" class="button load" hidden>Mostrar más fichas</button>
+        <noscript><p>Activa JavaScript para explorar las fichas.</p></noscript>
+      </section>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span>Radar IA · Reels y recursos</span>
+    <a class="text-link" href="https://help.instagram.com/620154495870484" target="_blank" rel="noopener noreferrer">Reels incrustados de Instagram</a>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <header class="dialog-top">
+      <span id="detail-category"></span>
+      <button class="close" id="detail-close" aria-label="Cerrar ficha" autofocus>×</button>
+    </header>
+    <div class="dialog-scroll">
+      <div class="detail-layout">
+        <div id="media" class="media"></div>
+        <section class="detail-info">
+          <h2 id="detail-title"></h2>
+          <p id="summary"></p>
+          <div id="tags" class="tags"></div>
+          <p class="note" id="note" hidden></p>
+          <section id="visual-section" hidden>
+            <h3>Qué se ve en el reel</h3>
+            <p id="visual"></p>
+          </section>
+          <div class="detail-actions">
+            <button id="save" class="button" aria-pressed="false">Guardar ficha</button>
+            <button id="share-detail" class="button">Copiar enlace</button>
+          </div>
+          <h3>Recursos de la ficha</h3>
+          <ul id="links" class="resource-list"></ul>
+          <p id="cta" hidden></p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

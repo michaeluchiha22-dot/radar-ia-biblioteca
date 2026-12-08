@@ -1,0 +1,3266 @@
+{
+  "updated": "2026-12-08",
+  "categories": [
+    {
+      "id": "video",
+      "label": "Video y sonido",
+      "count": 53
+    },
+    {
+      "id": "diseno",
+      "label": "Diseño y web",
+      "count": 32
+    },
+    {
+      "id": "agentes",
+      "label": "Agentes y código",
+      "count": 29
+    },
+    {
+      "id": "modelos",
+      "label": "Modelos e IA local",
+      "count": 15
+    },
+    {
+      "id": "automatizacion",
+      "label": "Automatización y SEO",
+      "count": 12
+    },
+    {
+      "id": "sistemas",
+      "label": "Sistemas y software",
+      "count": 9
+    },
+    {
+      "id": "seguridad",
+      "label": "Seguridad defensiva",
+      "count": 3
+    }
+  ],
+  "items": [
+    {
+      "id": "Dd_wY7JCkWM",
+      "title": "Edición de video con Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Dd_wY7JCkWM/",
+      "summary": "Flujo de edición con Claude y un estilo guardado. El autor dice que no utilizó los editores citados.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "Opus 5.5",
+        "ChatGPT",
+        "DaVinci Resolve",
+        "Premiere",
+        "CapCut",
+        "Higgsfield"
+      ],
+      "status": "enlaces",
+      "cta": "EDITOR",
+      "note": "",
+      "links": [
+        {
+          "title": "Tutorial de Alejandro",
+          "url": "https://www.youtube.com/watch?v=DKj9bT0cAaM",
+          "host": "www.youtube.com"
+        }
+      ]
+    },
+    {
+      "id": "DdXHrt8zYuI",
+      "title": "Visualización geoespacial en 3D",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DdXHrt8zYuI/",
+      "summary": "El reel presenta un mapa con capas de satélites, vuelos y tráfico. Enseña el README y vistas del globo y de una ciudad.",
+      "visual": "El proyecto visualiza datos geoespaciales sobre un globo y una ciudad 3D, con capas como satélites, vuelos y tráfico. Aparecen la documentación y ejemplos de la interfaz.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DckE7PjBmsv",
+      "title": "Pistas separadas por aplicación en OBS",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DckE7PjBmsv/",
+      "summary": "Enseña el concepto de capturar aplicaciones individuales para mezclar fuentes de audio por separado.",
+      "visual": "En OBS abre Añadir fuente y selecciona Captura de audio de aplicación. Se ven el mezclador, medidores separados y un selector de ventana.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DcYpxizOsHo",
+      "title": "OpenDesign",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DcYpxizOsHo/",
+      "summary": "El autor presenta OpenDesign como un entorno abierto de diseño asistido. Muestra aplicaciones a identidad de marca y distintas variantes de una pieza.",
+      "visual": "Se distingue el rótulo OpenDesign y una cuadrícula de configuraciones de marca con distintos colores y composiciones.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "GRATIS",
+      "note": "",
+      "links": [
+        {
+          "title": "OpenDesign",
+          "url": "https://open-design.ai/official/",
+          "host": "open-design.ai"
+        },
+        {
+          "title": "Repositorio de OpenDesign",
+          "url": "https://github.com/nexu-io/open-design",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DcJ-YW6T-Ti",
+      "title": "Generador local de video con IA",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DcJ-YW6T-Ti/",
+      "summary": "La voz describe generación desde texto o imágenes, dirección de cámara y audio. Los ejemplos muestran videos de acción y producto. El nombre se mantiene por confirmar.",
+      "visual": "Los ejemplos superiores alternan un plano de acción, una demostración de producto y una pieza de presentador. Al final se ve una pantalla de recursos con texto parcialmente borroso.",
+      "tags": [],
+      "status": "creador",
+      "cta": "VIDEO",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DbBqKXcBHpj",
+      "title": "OmniRoute",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DbBqKXcBHpj/",
+      "summary": "Presenta el enrutamiento entre proveedores para asistentes de código. Enseña el panel, una animación de cambio de modelo y terminal.",
+      "visual": "",
+      "tags": [
+        "OmniRoute",
+        "Claude Code",
+        "Gemini",
+        "GLM-5",
+        "caché semántica",
+        "API unificada"
+      ],
+      "status": "enlaces",
+      "cta": "IA",
+      "note": "",
+      "links": [
+        {
+          "title": "OmniRoute en GitHub",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DZkJatHJ3Tx",
+      "title": "Aplicación de streaming para móvil",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DZkJatHJ3Tx/",
+      "summary": "El reel muestra una interfaz de streaming con selección de idiomas y menciona servicios de video.",
+      "visual": "Se ven logotipos de servicios de streaming y un panel para seleccionar idiomas de la aplicación.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgp6mk_hUFJ",
+      "title": "Last30Days para investigación de tendencias",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/Dgp6mk_hUFJ/",
+      "summary": "La narración presenta una skill que consulta publicaciones recientes y resume temas con señales de interacción. La pantalla muestra el repositorio de Matt Van Horn.",
+      "visual": "El video abre el README de /last30days y baja hasta la tabla de fuentes. La voz explica la ventana de 30 días y el uso de votos e interacciones.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "TENDENCIAS",
+      "note": "",
+      "links": [
+        {
+          "title": "Last30Days en GitHub",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgpKBQouxuj",
+      "title": "CapCut y ChatGPT para una web interactiva",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgpKBQouxuj/",
+      "summary": "El autor muestra un sitio con transiciones de estaciones y ofrece su flujo y un paquete de recursos.",
+      "visual": "La demostración transforma tomas de un auto entre nieve y desierto. Se ven la instalación del plugin, las referencias cargadas y el montaje de la interacción del cursor en un editor web.",
+      "tags": [],
+      "status": "creador",
+      "cta": "CapCut",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgl8ILXtnG_",
+      "title": "Suite de correo con dominio propio",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/Dgl8ILXtnG_/",
+      "summary": "El reel muestra correo, calendario, reservas, archivos y DNS en Cloudflare. La voz menciona Resend para el envío. El autor difumina el nombre del repositorio en la pantalla.",
+      "visual": "Los fotogramas enseñan correo, calendario, reservas y Drive, una terminal de instalación con el repo borroso, la acción de volver a borradores y la condición de DNS en Cloudflare.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CORREO",
+      "note": "Mailflare coincide con varias funciones mostradas. El autor todavía no ha confirmado el nombre de su herramienta.",
+      "links": [
+        {
+          "title": "Mailflare en GitHub",
+          "url": "https://github.com/hieunc229/mailflare",
+          "host": "github.com"
+        },
+        {
+          "title": "Documentación de Mailflare",
+          "url": "https://mailflare.co/docs/api",
+          "host": "mailflare.co"
+        }
+      ]
+    },
+    {
+      "id": "DgnYkv5sWLh",
+      "title": "Neevito GFX",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgnYkv5sWLh/",
+      "summary": "Plugin de edición que reúne herramientas para agilizar el trabajo de gráficos.",
+      "visual": "El editor muestra paneles de subtítulos, resaltado de palabras por color y una línea de tiempo con clips y audio.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Der8ZGeRwkQ",
+      "title": "Motion rápido con After Effects e IA",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Der8ZGeRwkQ/",
+      "summary": "El creador presenta un flujo de motion graphics y comenta sus límites creativos.",
+      "visual": "Combina explicación a cámara con una consola de instrucciones para definir tema, visuales y efectos de un motion. La autora o el autor explica el papel de la edición humana.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgngFCPhMM9",
+      "title": "Cinco plugins para Claude Code",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgngFCPhMM9/",
+      "summary": "Ponytail, Unslop, Elephant-Goldfish, Agent Reach y Claude Code Setup. La publicación los presenta como ayudas para consumo, diseño, revisión, fuentes y configuración.",
+      "visual": "Abre con la consola de Claude Code, pasa por un antes y después de dashboard y un ejemplo de código, y termina con la lista de cinco plugins en pantalla.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "PLUGIN",
+      "note": "",
+      "links": [
+        {
+          "title": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "host": "github.com"
+        },
+        {
+          "title": "Unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "host": "github.com"
+        },
+        {
+          "title": "Elephant-Goldfish Model",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "host": "github.com"
+        },
+        {
+          "title": "Agent Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "host": "github.com"
+        },
+        {
+          "title": "Claude Code Setup",
+          "url": "https://claude.com/plugins/claude-code-setup",
+          "host": "claude.com"
+        }
+      ]
+    },
+    {
+      "id": "DgmSo0Vq37G",
+      "title": "Gradiente cromático en After Effects",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgmSo0Vq37G/",
+      "summary": "Demostración con efectos nativos, entre ellos Colorama y desenfoques radiales. El autor ofrece el proyecto.",
+      "visual": "Muestra el resultado animado de un degradado circular con colores cambiantes, la lista de capas de After Effects y los ajustes de Colorama y desenfoques.",
+      "tags": [],
+      "status": "pago",
+      "cta": "Abstract",
+      "note": "Motion Buoy ofrece el proyecto .aep editable para After Effects 2027. El precio aparece en Gumroad.",
+      "links": [
+        {
+          "title": "Abstract Chromatic Gradients en Gumroad",
+          "url": "https://motionbuoy.gumroad.com/l/chromaticgradients",
+          "host": "motionbuoy.gumroad.com"
+        }
+      ]
+    },
+    {
+      "id": "Dgmsl79OejO",
+      "title": "Open Higgsfield y ComfyUI",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/Dgmsl79OejO/",
+      "summary": "Presenta una colección de skills para un flujo de video generativo, desde la historia hasta subtítulos. La comparación comercial pertenece al autor.",
+      "visual": "El explainer animado usa personajes para Claude e Higgsfield. Al final aparece /video-director con una lista de historia, imágenes, video, voz y subtítulos.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "",
+      "note": "",
+      "links": [
+        {
+          "title": "Open Higgsfield Skills en GitHub",
+          "url": "https://github.com/mojomast/open-higgsfield-skills",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgoK9EEIt4T",
+      "title": "Crear una app con vibe coding",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgoK9EEIt4T/",
+      "summary": "El reel anuncia un flujo para construir apps con ayuda de ChatGPT o Codex. La descripción no identifica las etapas.",
+      "visual": "El texto en pantalla separa planificación, construcción, despliegue y seguimiento. Nombra Claude, Figma, Supabase, Clerk, Stripe, GitHub, Vercel, Cloudflare, Resend, PostHog y Sentry.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dfh0a6jCX7X",
+      "title": "FreeVideo y MiniMax H3",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/Dfh0a6jCX7X/",
+      "summary": "El reel presenta generación en ComfyUI con referencias de imagen, video o audio y anuncia un mínimo de 8 GB de VRAM y 16 GB de RAM.",
+      "visual": "Muestra el README FlashML-org/FreeVideo, un render de ejemplo de MiniMax H3 y la sección de integración con ComfyUI. El requisito de memoria indicado es el del proyecto.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "FREEVIDEO",
+      "note": "",
+      "links": [
+        {
+          "title": "FlashML-org/FreeVideo en GitHub",
+          "url": "https://github.com/FlashML-org/FreeVideo",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DfQcbrLusQW",
+      "title": "Sala de edición con agentes de IA",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DfQcbrLusQW/",
+      "summary": "El creador enseña su panel animado y distingue tareas como corte de tomas y motion graphics. El panel comunica el estado de cada editor a través de una vista general.",
+      "visual": "El autor apunta a un televisor con un mapa animado de su sala de trabajo. El panel muestra estaciones para corte, motion graphics y estado de tareas.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DeslUCPR3zt",
+      "title": "Chat Video Pro y Story Cutter para Premiere",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DeslUCPR3zt/",
+      "summary": "El autor presenta un asistente de montaje preliminar para organizar material con diálogos. Argon es el nombre empleado en el reel.",
+      "visual": "Muestra una línea de tiempo con diálogo en Premiere, un selector de modelos y una ventana de Chat Video Pro. El clip atribuye el montaje preliminar a la integración anunciada.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "ARGON",
+      "note": "",
+      "links": [
+        {
+          "title": "Story Cutter",
+          "url": "https://docs.chatvideopro.com/conversation-starters/story-cutter-assistant",
+          "host": "docs.chatvideopro.com"
+        },
+        {
+          "title": "Otra publicación de la misma oferta",
+          "url": "https://www.instagram.com/p/DfTatGDxiAd/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "Dgkk5Psxxg9",
+      "title": "Biblioteca de prompts para animaciones al hacer scroll",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dgkk5Psxxg9/",
+      "summary": "Incluye referencias de diseño web y Three.js. La biblioteca se anuncia en el perfil de la creadora.",
+      "visual": "Se ven referencias de páginas con tipografía, transiciones y composiciones de alto contraste que el reel atribuye a prompts de diseño.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "LIBRARY",
+      "note": "",
+      "links": [
+        {
+          "title": "Biblioteca GetLayers",
+          "url": "https://www.getlayers.ai/",
+          "host": "www.getlayers.ai"
+        },
+        {
+          "title": "Perfil de la creadora",
+          "url": "https://www.instagram.com/cathweb.design/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "DgnV2DvyRG7",
+      "title": "HyperFrames",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgnV2DvyRG7/",
+      "summary": "El reel explica la generación y edición de proyectos de video con HTML y exportación a MP4. Muestra el repositorio de HeyGen y sus tres formas de uso.",
+      "visual": "Se ve el repositorio de HeyGen, la tabla Studio / agente codificador / chat y la galería de ejemplos. La voz explica cómo ajustar un título, corte o subtítulo.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "FRAMES",
+      "note": "",
+      "links": [
+        {
+          "title": "HyperFrames en GitHub",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgjEcHxguUi",
+      "title": "Montaje de una pieza corta",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgjEcHxguUi/",
+      "summary": "La pantalla muestra el resultado de una edición y su línea de tiempo organizada en varias pistas. Sirve como referencia visual.",
+      "visual": "La grabación muestra secuencias de un editor de video, con tomas de producto, rótulos y la línea de tiempo con varias capas.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "De3tTWKo56w",
+      "title": "Plugin de Claude para After Effects",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/De3tTWKo56w/",
+      "summary": "El autor ofrece un recurso que integra el asistente con flujos de motion en After Effects.",
+      "visual": "La interfaz oscura muestra una biblioteca de motion, controles de presets y previsualizaciones como «Make it move» y «Splash Click».",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "plugin",
+      "note": "",
+      "links": [
+        {
+          "title": "Tienda oficial de Sowveil",
+          "url": "https://sougetsustore.com/",
+          "host": "sougetsustore.com"
+        }
+      ]
+    },
+    {
+      "id": "DgHr8ESRT4f",
+      "title": "Skill para 3D y motion graphics",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgHr8ESRT4f/",
+      "summary": "Se anuncia una skill de Claude para gráficos animados 3D. Su formato y alcance están pendientes de inspección audiovisual.",
+      "visual": "El video comienza en Finder con una ventana de Claude detrás. Después recorre una galería de motion con tarjetas y ejemplos, con el rótulo «3D + Motion Graphics Skill File».",
+      "tags": [],
+      "status": "creador",
+      "cta": "Skill",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgi6f8lT9Zm",
+      "title": "Demostración con Claude Code y HyperFrames",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Dgi6f8lT9Zm/",
+      "summary": "El creador atribuye su edición a Claude Code, HyperFrames y varias skills, y ofrece un flujo en portugués.",
+      "visual": "La pantalla rotula Claude y HyperFrames. Se ven líneas geométricas animadas, un logo verde y un cierre tipográfico.",
+      "tags": [],
+      "status": "creador",
+      "cta": "GUIA",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgkWfsxOCfk",
+      "title": "Cinco plugins de diseño para Claude",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgkWfsxOCfk/",
+      "summary": "El autor ofrece una guía con la función de cada plugin, su instalación y ejemplos de instrucciones.",
+      "visual": "Con ejemplos de landing, componentes y dashboard se presentan cinco extensiones y decisiones de espaciado, color, iconos, texto y movimiento.",
+      "tags": [],
+      "status": "creador",
+      "cta": "DESIGN",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DghYz2bvaQz",
+      "title": "Cinco herramientas de Claude Code",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DghYz2bvaQz/",
+      "summary": "La voz enumera Playwright, OmniRoute, Headroom, MemPalace y Frontend Design. La animación representa ruta alternativa, reducción de contexto, memoria y acabado de diseño.",
+      "visual": "La animación abre con una terminal de Claude Code. Usa un transportador, una caja con documentos, un estante y un traje para ilustrar los distintos conceptos explicados.",
+      "tags": [],
+      "status": "creador",
+      "cta": "CLAUDE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgkHiMqxDgv",
+      "title": "Firecrawl para preparar fuentes web",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DgkHiMqxDgv/",
+      "summary": "Presenta conversión de páginas públicas en texto procesable y extracción de datos para un agente.",
+      "visual": "La animación identifica firecrawl/firecrawl, ilustra extracción de texto y termina con una simulación del comentario FIRECRAWL.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "FIRECRAWL",
+      "note": "",
+      "links": [
+        {
+          "title": "Firecrawl en GitHub",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgkybDZBTSQ",
+      "title": "Claude y DataForSEO",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DgkybDZBTSQ/",
+      "summary": "Flujo de auditoría de SEO previo a publicar una web. El creador ofrece una guía paso a paso.",
+      "visual": "Intercala un presentador al micrófono, rótulos de pasos y un flujo vertical para ejecutar una revisión de SEO.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "NEGOCIO",
+      "note": "El video recorre cinco pasos: elegir un nicho, diagnosticar una ficha de Google Maps, preparar la propuesta, optimizar la ficha y ofrecer seguimiento recurrente.",
+      "links": [
+        {
+          "title": "Página de la masterclass de Dani",
+          "url": "https://danillamazares.com/masterclass-negocio-claude/",
+          "host": "danillamazares.com"
+        },
+        {
+          "title": "Reproductor de la masterclass",
+          "url": "https://danillamazares.com/masterclass-negocio-claude/play/",
+          "host": "danillamazares.com"
+        },
+        {
+          "title": "Masterclass en YouTube",
+          "url": "https://www.youtube.com/watch?v=8I4A9b9ktbc",
+          "host": "www.youtube.com"
+        }
+      ]
+    },
+    {
+      "id": "DdjiwlqoJqO",
+      "title": "Bencho para microinteracciones",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DdjiwlqoJqO/",
+      "summary": "Colección de componentes que reaccionan al pulsar, arrastrar, deslizar o mover el cursor.",
+      "visual": "Se recorre el sitio de Bencho, con previsualizaciones de tarjetas, varios estados de un componente y controles de ajuste.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "",
+      "note": "",
+      "links": [
+        {
+          "title": "Bencho",
+          "url": "https://bencho.dev/",
+          "host": "bencho.dev"
+        }
+      ]
+    },
+    {
+      "id": "DglaVoAvtDF",
+      "title": "Reanimate para estudiar animaciones web",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DglaVoAvtDF/",
+      "summary": "Extrae pautas de tiempos y movimiento de una referencia para recrear el comportamiento en una interfaz propia.",
+      "visual": "Los diagramas separan tiempos de barra, etiquetas e iconos, muestran una curva de movimiento y comparan dos composiciones.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "REANIMAR",
+      "note": "",
+      "links": [
+        {
+          "title": "Reanimate",
+          "url": "https://reanimate.niazmorshed.dev/",
+          "host": "reanimate.niazmorshed.dev"
+        }
+      ]
+    },
+    {
+      "id": "DglggMih7kv",
+      "title": "Guía de edición con Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DglggMih7kv/",
+      "summary": "Se ofrece material para mejorar el flujo de edición. La descripción no identifica la herramienta de render.",
+      "visual": "La pantalla muestra un prompt o interfaz de Claude y una muestra de edición con efectos en el sujeto. El rótulo invita a pedir la guía.",
+      "tags": [],
+      "status": "creador",
+      "cta": "GUÍA",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgjWMe4BnN6",
+      "title": "Barra lateral de vidrio esmerilado",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgjWMe4BnN6/",
+      "summary": "Referencia de interacción con expansión, plegado, mensajería y modo oscuro.",
+      "visual": "La barra flotante pasa de iconos a mensajería y a navegación expandida sobre el fondo desenfocado.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DglqzOWS-8V",
+      "title": "Guía para configurar un agente de Google",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DglqzOWS-8V/",
+      "summary": "El CTA ofrece configuración. La descripción no identifica el nombre exacto del agente.",
+      "visual": "El video rotula Google Research y usa una gráfica ascendente para explicar un agente que prueba alternativas y evalúa resultados.",
+      "tags": [],
+      "status": "creador",
+      "cta": "GOOGLE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DezD0vhzvvL",
+      "title": "Dashboard V15",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DezD0vhzvvL/",
+      "summary": "Referencia de panel administrativo con tarjetas analíticas y paleta blanca y naranja.",
+      "visual": "La demo revela Dashboard V15, tarjetas naranjas de métricas, gráficas y una zona de código debajo.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgj0ZD8tVR9",
+      "title": "Dashboard V63",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dgj0ZD8tVR9/",
+      "summary": "Referencia de panel con blanco, granate y animaciones en los componentes.",
+      "visual": "Se ve la entrada animada del Dashboard V63, la barra lateral granate, la tabla y las tarjetas inferiores.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DglROETxpM9",
+      "title": "Edición de un crudo de pódcast con Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DglROETxpM9/",
+      "summary": "El creador presenta una edición de muestra a partir de un clip sin editar y ofrece su skill.",
+      "visual": "Presenta un montaje de pódcast con varias pistas, recortes, cambios de plano y textos en pantalla como parte de la demostración de la skill.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Perfil de Eight Senses Media",
+          "url": "https://www.instagram.com/eightsenses.media/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "Df3-R7gSmqA",
+      "title": "AutoEdit Content Creator Mode",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Df3-R7gSmqA/",
+      "summary": "Presenta un plugin de edición asistida para Adobe Premiere Pro y lo anuncia como gratuito.",
+      "visual": "Muestra Premiere en una laptop, el panel de AutoEdit y una secuencia con varias pistas. Rótulos identifican Opus y Premiere.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CLAUDE",
+      "note": "",
+      "links": [
+        {
+          "title": "AutoEdit Creator Mode",
+          "url": "https://www.autoeditai.net/",
+          "host": "www.autoeditai.net"
+        },
+        {
+          "title": "Tutoriales oficiales de AutoEdit",
+          "url": "https://www.autoeditai.net/docs",
+          "host": "www.autoeditai.net"
+        }
+      ]
+    },
+    {
+      "id": "DgkyEJWMCry",
+      "title": "Explainer animado para SaaS",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgkyEJWMCry/",
+      "summary": "Referencia de motion graphics y After Effects. El CTA promociona un servicio de producción.",
+      "visual": "La demo muestra pantallas de ejemplo con textos y gráficas animadas propias de un video explicativo de producto.",
+      "tags": [],
+      "status": "pago",
+      "cta": "SAAS",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgk2NAPhKke",
+      "title": "Unslop para revisar el acabado de una web",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dgk2NAPhKke/",
+      "summary": "La publicación presenta la skill como revisión de patrones visuales repetitivos y de jerarquía en interfaces generadas.",
+      "visual": "Declara un «detector de IA» visual, enseña un ejemplo de Logo Design y cierra con una lista de tres skills.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "LOGO",
+      "note": "",
+      "links": [
+        {
+          "title": "Unslop de heydamir",
+          "url": "https://github.com/heydamir/unslop",
+          "host": "github.com"
+        },
+        {
+          "title": "Guía de tres skills de diseño",
+          "url": "https://blackdark.club/es/blackbox/skills-claude-code-diseno-web-logos",
+          "host": "blackdark.club"
+        },
+        {
+          "title": "Logo Design",
+          "url": "https://github.com/kaankiziltug/logo-design-skill",
+          "host": "github.com"
+        },
+        {
+          "title": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DglGdCrvT0S",
+      "title": "Alternativas a las suscripciones de IA",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DglGdCrvT0S/",
+      "summary": "El clip está etiquetado como Claude Code e IA. Falta identificar su propuesta en pantalla.",
+      "visual": "Se ve una lista de modelos, un selector rápido y una página de coworker financiado con anuncios.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgiIKLBKxeh",
+      "title": "Rensei pack de SFX",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgiIKLBKxeh/",
+      "summary": "La pantalla anuncia más de cien efectos y muestra categorías como rises, clicks, whooshes y pop-ups en una carpeta. El autor ofrece el pack con SFX.",
+      "visual": "Se ven rótulos de más de 100 sonidos gratis, rises, clicks, whooshes y pop-ups. La caja rosa se identifica como Rensei pack.",
+      "tags": [],
+      "status": "creador",
+      "cta": "SFX",
+      "note": "Rensei ofrece dos colecciones: una selección de 46 efectos y un segundo pack de 4.100 archivos en 106 carpetas. El acceso se solicita en el reel.",
+      "links": []
+    },
+    {
+      "id": "DgdQaUbKIPc",
+      "title": "Repositorios para dominio y alojamiento",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DgdQaUbKIPc/",
+      "summary": "Recopila tres recursos de GitHub para comparar opciones de despliegue de proyectos personales.",
+      "visual": "Las tarjetas del video comparan costes de dominio y alojamiento, mencionan FreeDomain y muestran un indicador de consumo de plan.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "DOMINIO",
+      "note": "",
+      "links": [
+        {
+          "title": "free-for-dev",
+          "url": "https://github.com/ripienaar/free-for-dev",
+          "host": "github.com"
+        },
+        {
+          "title": "FreeDomain",
+          "url": "https://github.com/DigitalPlatDev/FreeDomain",
+          "host": "github.com"
+        },
+        {
+          "title": "awesome-selfhosted",
+          "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgkxHzqx95H",
+      "title": "Free Claude Code",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DgkxHzqx95H/",
+      "summary": "El reel presenta un puente para usar otros proveedores en un flujo de desarrollo. La disponibilidad y sus condiciones dependen de cada proveedor.",
+      "visual": "El reel muestra terminal, iconos de Windows, macOS y Linux y una cuadrícula de asistentes admitidos. La cifra de precio es parte de su comparación promocional.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CLAUDE",
+      "note": "",
+      "links": [
+        {
+          "title": "Repositorio oficial",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgjPKWih0Iw",
+      "title": "Coste de créditos para IA",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DgjPKWih0Iw/",
+      "summary": "La descripción habla de alternativas a comprar créditos. El producto y sus requisitos quedan por confirmar.",
+      "visual": "La grabación muestra un selector de modelos con niveles y una página promocional de un asistente gratuito. El rótulo pide SAUCE.",
+      "tags": [],
+      "status": "creador",
+      "cta": "SAUCE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgiw_mVy2kF",
+      "title": "Tutorial de servicios web con Claude",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dgiw_mVy2kF/",
+      "summary": "El autor ofrece un tutorial y hace una afirmación de ingresos sin sustento independiente en la descripción.",
+      "visual": "El presentador muestra un diagrama de pasos comerciales, ejemplos de oferta y cifras ilustrativas.",
+      "tags": [],
+      "status": "creador",
+      "cta": "WEB",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgcuXjWu6kj",
+      "title": "Tres modificaciones de Claude Code",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgcuXjWu6kj/",
+      "summary": "La publicación propone ajustes de sesión y de programación. Falta identificar los tres nombres en el video.",
+      "visual": "El presentador intercala una terminal de Claude Code, gráficos de uso del contexto y una interfaz del proyecto. La explicación se centra en cambios de configuración.",
+      "tags": [],
+      "status": "creador",
+      "cta": "MODS",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DdMFJp7KKld",
+      "title": "Memanto",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DdMFJp7KKld/",
+      "summary": "Presenta memoria persistente para Claude Code, Codex y Cursor.",
+      "visual": "El presentador alterna con un flujo de memoria, una tabla de agentes registrados y la documentación de Memanto.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "",
+      "note": "",
+      "links": [
+        {
+          "title": "Memanto",
+          "url": "https://memanto.ai/",
+          "host": "memanto.ai"
+        },
+        {
+          "title": "Integración de Claude",
+          "url": "https://github.com/moorcheh-ai/claude-memanto",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgkH2goT43q",
+      "title": "Trece skills para crear contenido en Instagram",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DgkH2goT43q/",
+      "summary": "La descripción menciona ideación de ganchos, guiones y análisis para un flujo de contenido.",
+      "visual": "El video desplaza el README de Instagram Agent, muestra la tabla de funciones y destaca guiones y análisis de contenido.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "INSTAGRAM",
+      "note": "",
+      "links": [
+        {
+          "title": "Instagram Agent Skill en GitHub",
+          "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgiUyj4OvNH",
+      "title": "Cinco opciones a Webflow",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgiUyj4OvNH/",
+      "summary": "El reel recopila constructores web y abre su lista con Elementor. La oferta incluye los enlaces de los cinco.",
+      "visual": "La edición recorre fichas de constructores web, incluida Framely, y termina con la palabra para recibir sus enlaces.",
+      "tags": [],
+      "status": "creador",
+      "cta": "WEBSITE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Deg7q8AK1Qc",
+      "title": "xtool y desarrollo de iOS",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/Deg7q8AK1Qc/",
+      "summary": "Presenta un flujo de desarrollo Swift sin Mac. El reel no acredita por sí solo todas las etapas de compilación, firma y publicación.",
+      "visual": "Se ven código Swift, documentación de inicio de sesión y pantallas del proyecto xtool. El rótulo menciona WSL como entorno de trabajo.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "MAC",
+      "note": "",
+      "links": [
+        {
+          "title": "xtool en GitHub",
+          "url": "https://github.com/xtool-org/xtool",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "Dgf81J3yvQu",
+      "title": "Graphify para mapear el proyecto",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/Dgf81J3yvQu/",
+      "summary": "Propone usar un grafo de la base de código para orientar cada sesión hacia los archivos relevantes.",
+      "visual": "El nombre Graphify aparece sobre el presentador. La animación lo relaciona con un mapa del proyecto y muestra un recuadro de instalación.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "MAPA",
+      "note": "La guía entregada incluye siete páginas sobre Graphify. El repositorio público reúne la documentación del proyecto.",
+      "links": [
+        {
+          "title": "Graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DggkZO7NkgD",
+      "title": "Contexto compartido entre asistentes",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DggkZO7NkgD/",
+      "summary": "El autor anuncia una herramienta de memoria entre Claude, ChatGPT y Antigravity. La descripción la presenta como próxima publicación.",
+      "visual": "Grabación de un panel de sesiones y de un editor con asistentes, tareas y herramientas en una barra lateral.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgf1JdyIJJe",
+      "title": "Webstudio, Onlook, Elementor y Puck",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dgf1JdyIJJe/",
+      "summary": "Selección de repositorios para construir o editar sitios. El quinto se deja pendiente de confirmar en pantalla.",
+      "visual": "El reel despliega fichas breves de cinco constructores y muestra Elementor en pantalla, con su interfaz visual.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "WEBSITE",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía WEBSITE",
+          "url": "https://pedroai.dev/gift/5-free-website-builders-that-replace-webflow/",
+          "host": "pedroai.dev"
+        }
+      ]
+    },
+    {
+      "id": "DggZBZQy_J_",
+      "title": "Configuración de Claude para reducir tokens",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DggZBZQy_J_/",
+      "summary": "Ofrece una guía y anuncia un ahorro del 50 %. La magnitud queda como afirmación del reel.",
+      "visual": "Contrapone un medidor de contexto y la selección de modelos, con tarjetas sobre el flujo del programador.",
+      "tags": [],
+      "status": "creador",
+      "cta": "CLAUDE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DggQxBxoBJ9",
+      "title": "FreeLLMAPI y Ponytail",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DggQxBxoBJ9/",
+      "summary": "Presenta enrutamiento entre modelos con cupos gratuitos y una herramienta orientada a reducir el trabajo de generación de código.",
+      "visual": "Usa una hilera de iconos y una animación de un instalador para ilustrar enrutamiento y revisiones previas de extensiones.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "ENCHUFE",
+      "note": "",
+      "links": [
+        {
+          "title": "FreeLLMAPI",
+          "url": "https://github.com/Pendia/FreeLLMAPI",
+          "host": "github.com"
+        },
+        {
+          "title": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgbX2-WR5C1",
+      "title": "Edición para clientes con Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgbX2-WR5C1/",
+      "summary": "El reel atribuye el montaje a Claude y muestra fragmentos editados de una entrevista. El diálogo del ejemplo habla de glucosa, mientras que el tema técnico se reconoce por los rótulos y la demostración.",
+      "visual": "El rótulo dice «Claude le edita a mis clientes». Se muestran una entrevista en pantalla dividida, una ilustración animada y un recurso visual de apoyo.",
+      "tags": [],
+      "status": "creador",
+      "cta": "TUTORIAL",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgaoMBlJYBE",
+      "title": "Deepframe para After Effects",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgaoMBlJYBE/",
+      "summary": "El autor presenta un asistente para preparar, editar y animar proyectos con instrucciones en texto.",
+      "visual": "En After Effects se ve un reloj, un icono animado y una cifra que cambia. El rótulo anuncia Claude dentro del editor y pide DEEP.",
+      "tags": [],
+      "status": "creador",
+      "cta": "DEEP",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgZyJxLTl4r",
+      "title": "Colección de 25 plugins de Claude Code",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgZyJxLTl4r/",
+      "summary": "La descripción enumera Ponytail, Unslop, Elephant-Goldfish, Agent Reach y Claude Code Setup. El resto se ofrece en una lista aparte.",
+      "visual": "Muestra páginas de GitHub, una comparación de Ponytail, documentación de EGM y una tabla de fuentes de Agent Reach. Completa cinco de la lista anunciada.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "VEINTICINCO",
+      "note": "Los cinco plugins del reel y los otros veinte de la guía, con sus repositorios.",
+      "links": [
+        {
+          "title": "Los cinco del reel relacionado",
+          "url": "https://www.instagram.com/p/DgngFCPhMM9/",
+          "host": "www.instagram.com"
+        },
+        {
+          "title": "Lista de 25 plugins",
+          "url": "https://aicolega.com/es/guias/mejores-plugins-claude-code-gratis/",
+          "host": "aicolega.com"
+        },
+        {
+          "title": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "host": "github.com"
+        },
+        {
+          "title": "Unslop",
+          "url": "https://github.com/avivgerz-hue/unslop",
+          "host": "github.com"
+        },
+        {
+          "title": "Elephant-Goldfish Model",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "host": "github.com"
+        },
+        {
+          "title": "Agent Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "host": "github.com"
+        },
+        {
+          "title": "Claude Code Setup",
+          "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
+          "host": "github.com"
+        },
+        {
+          "title": "claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "host": "github.com"
+        },
+        {
+          "title": "i-have-adhd",
+          "url": "https://github.com/ayghri/i-have-adhd",
+          "host": "github.com"
+        },
+        {
+          "title": "marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "host": "github.com"
+        },
+        {
+          "title": "agents",
+          "url": "https://github.com/wshobson/agents",
+          "host": "github.com"
+        },
+        {
+          "title": "lemo-opuscar",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar",
+          "host": "github.com"
+        },
+        {
+          "title": "pixelfx",
+          "url": "https://github.com/patch-gg/pixelfx",
+          "host": "github.com"
+        },
+        {
+          "title": "autoharness",
+          "url": "https://github.com/tigerless-labs/autoharness",
+          "host": "github.com"
+        },
+        {
+          "title": "universal-modder",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "host": "github.com"
+        },
+        {
+          "title": "harness",
+          "url": "https://github.com/revfactory/harness",
+          "host": "github.com"
+        },
+        {
+          "title": "floorplan",
+          "url": "https://github.com/haydenschmitty/floorplan",
+          "host": "github.com"
+        },
+        {
+          "title": "fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "host": "github.com"
+        },
+        {
+          "title": "scroll-craft",
+          "url": "https://github.com/nateherkai/scroll-craft",
+          "host": "github.com"
+        },
+        {
+          "title": "terminal-browser",
+          "url": "https://github.com/zenbu-labs/terminal-browser",
+          "host": "github.com"
+        },
+        {
+          "title": "design-extract",
+          "url": "https://github.com/Manavarya09/design-extract",
+          "host": "github.com"
+        },
+        {
+          "title": "claude-octopus",
+          "url": "https://github.com/nyldn/claude-octopus",
+          "host": "github.com"
+        },
+        {
+          "title": "vibe-wise",
+          "url": "https://github.com/nykooi1/vibe-wise",
+          "host": "github.com"
+        },
+        {
+          "title": "notfair-plugin",
+          "url": "https://github.com/nowork-studio/notfair-plugin",
+          "host": "github.com"
+        },
+        {
+          "title": "arscontexta",
+          "url": "https://github.com/agenticnotetaking/arscontexta",
+          "host": "github.com"
+        },
+        {
+          "title": "pro-workflow",
+          "url": "https://github.com/rohitg00/pro-workflow",
+          "host": "github.com"
+        },
+        {
+          "title": "cc-safety-net",
+          "url": "https://github.com/kenryu42/cc-safety-net",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgY1ErQxnF3",
+      "title": "Montaje automatizado con Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgY1ErQxnF3/",
+      "summary": "La pantalla compara una caricatura del editor con clips de apoyo y una pieza de muestra. El autor ofrece su software con un comentario.",
+      "visual": "Se alternan animación, capturas de una pieza editada y el rótulo que atribuye el flujo a Claude.",
+      "tags": [],
+      "status": "creador",
+      "cta": "SOFTWARE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DdSOWtCxvPh",
+      "title": "FireCut en Premiere y DaVinci",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DdSOWtCxvPh/",
+      "summary": "Presenta un plugin para automatizar partes repetitivas del montaje. La compatibilidad exacta por versión queda por verificar.",
+      "visual": "El presentador recorre el panel de FireCut junto a la línea de tiempo y enseña controles de cortes, clips, texto y otras tareas repetitivas.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgV86Yqx9FT",
+      "title": "Dividir planificación, código y lectura entre modelos",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgV86Yqx9FT/",
+      "summary": "El autor propone Opus para planificar y revisar, Sonnet para programar y Haiku para leer el proyecto.",
+      "visual": "El motion asigna a Opus, Sonnet y Haiku roles distintos y enseña un ejemplo de reparto de tareas en un proyecto.",
+      "tags": [],
+      "status": "creador",
+      "cta": "SISTEMA",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgYb_Wzv0Tn",
+      "title": "Motion con una skill para Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgYb_Wzv0Tn/",
+      "summary": "El reel atribuye su resultado a una skill propia. Ofrece instrucciones para producir videos similares.",
+      "visual": "Una interfaz de chat junto a terminal muestra una animación de móvil vinculada a la música y el CTA SKILL.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "SKILL",
+      "note": "",
+      "links": [
+        {
+          "title": "Página de VEXIO",
+          "url": "https://vexio.whop.site/",
+          "host": "vexio.whop.site"
+        }
+      ]
+    },
+    {
+      "id": "DgXzQmsitKr",
+      "title": "Aprender edición con Claude Code",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgXzQmsitKr/",
+      "summary": "Contenido formativo que presenta Claude como herramienta para el editor y recomienda aprender mediante práctica.",
+      "visual": "La presentadora intercala el flujo de Claude Code con un ejemplo de motion y menciona FFmpeg e HyperFrames en pantalla.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df7iqLoxy-p",
+      "title": "Claude como coordinador de Codex",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/Df7iqLoxy-p/",
+      "summary": "El flujo propone que Claude planifique y delegue la implementación en Codex. El ahorro que anuncia requiere medición con tareas comparables.",
+      "visual": "La composición compara Claude y ChatGPT, enseña una terminal de delegación y calcula el coste de dos suscripciones como ejemplo.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CODEX",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía CODEX de Víctor",
+          "url": "https://claude.ai/artifact/MJFkGgn8FTDSLNiVoim2Lo",
+          "host": "claude.ai"
+        }
+      ]
+    },
+    {
+      "id": "DgONpXoN_mR",
+      "title": "Agentic Liquid Glass",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgONpXoN_mR/",
+      "summary": "Demostración de refracción del fondo aplicada a tarjetas a través de una skill para agentes.",
+      "visual": "Compara una tarjeta sobre distintos fondos y deja ver un editor de código junto a la demostración de refracción.",
+      "tags": [],
+      "status": "pago",
+      "cta": "GLASS",
+      "note": "",
+      "links": [
+        {
+          "title": "Vision Pictures",
+          "url": "https://visionpictures.net/p/agentic-liquid-glass",
+          "host": "visionpictures.net"
+        }
+      ]
+    },
+    {
+      "id": "DgLQJCaJcjj",
+      "title": "De preguntas a skills en Claude",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgLQJCaJcjj/",
+      "summary": "Ruta de aprendizaje que incluye contexto, archivos, proyectos, estilo personal, conectores y skills.",
+      "visual": "Presenta los niveles como una escalera y acaba enseñando la edición de una tarea programada en la interfaz.",
+      "tags": [],
+      "status": "creador",
+      "cta": "GUÍA",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfTatGDxiAd",
+      "title": "Story Cutter y Argon en Premiere",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DfTatGDxiAd/",
+      "summary": "Otra publicación sobre edición preliminar asistida. Comparte el CTA ARGON con la demostración relacionada.",
+      "visual": "Se ven Premiere, una ventana de instrucciones para el asistente y un primer montaje editable con varias pistas.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "ARGON",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de ARGON",
+          "url": "https://www.instagram.com/p/DeslUCPR3zt/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "DgVpaEqswQF",
+      "title": "PhoneBox como panel de mandos en Android",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DgVpaEqswQF/",
+      "summary": "Reutiliza el teléfono para ejecutar acciones y abrir programas en el ordenador mediante un panel.",
+      "visual": "Se muestran el panel del teléfono, un paso de configuración y cartelas de compatibilidad y uso desde el ordenador.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "ANDROID",
+      "note": "",
+      "links": [
+        {
+          "title": "Repositorio de PhoneBox",
+          "url": "https://github.com/ersinkoc/phonebox",
+          "host": "github.com"
+        },
+        {
+          "title": "Guía de instalación",
+          "url": "https://github.com/ersinkoc/phonebox/blob/main/docs/SETUP.md",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgT1_O6NCW-",
+      "title": "AutoEdit para Premiere Pro",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgT1_O6NCW-/",
+      "summary": "Demostración relacionada con Content Creator Mode y el mismo CTA CLAUDE.",
+      "visual": "La laptop muestra Premiere y AutoEdit, varias pistas de colores y un título animado generado en el ejemplo.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CLAUDE",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de AutoEdit",
+          "url": "https://www.instagram.com/p/Df3-R7gSmqA/",
+          "host": "www.instagram.com"
+        },
+        {
+          "title": "Descarga oficial",
+          "url": "https://www.autoeditai.net/",
+          "host": "www.autoeditai.net"
+        }
+      ]
+    },
+    {
+      "id": "DgSNHjIT4jK",
+      "title": "Editar un recorrido inmobiliario con una skill",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgSNHjIT4jK/",
+      "summary": "Muestra un caso de edición de un recorrido de villa a partir de un crudo.",
+      "visual": "La pantalla de Claude incluye vistas verticales de una villa, transiciones y pasos del flujo junto al video.",
+      "tags": [],
+      "status": "pago",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de la skill",
+          "url": "https://www.instagram.com/p/DgOPFc-PgYn/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "DgQisbbha9Z",
+      "title": "CLI-Anything",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DgQisbbha9Z/",
+      "summary": "El reel presenta un proyecto para exponer operaciones de aplicaciones a un agente a través de CLI, con o sin MCP disponible.",
+      "visual": "La animación conecta Claude con iconos de Blender, GIMP, OBS y Godot, muestra código y explica que CLI-Anything construye interfaces de línea de comandos.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CONTROL",
+      "note": "",
+      "links": [
+        {
+          "title": "HKUDS/CLI-Anything en GitHub",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgSBWLwSyjF",
+      "title": "Convertir fuentes web en datos para una API",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DgSBWLwSyjF/",
+      "summary": "La descripción ofrece una herramienta para transformar información web en una API. La implementación concreta queda por verificar.",
+      "visual": "Presenta iconos de aplicaciones y un ejemplo de instrucciones para extraer campos seleccionados de una página.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "API",
+      "note": "",
+      "links": [
+        {
+          "title": "OpenAPI Generator en GitHub",
+          "url": "https://github.com/openapitools/openapi-generator",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "Df4ltNKgDzT",
+      "title": "Paquete premium de más de 5.000 efectos",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Df4ltNKgDzT/",
+      "summary": "La pantalla muestra formas de onda y ejemplos de interruptor, engranajes y teclado. Es una promoción comercial con palabra SFX visible.",
+      "visual": "Vista de un pack premium de SFX con muestras etiquetadas Switch, Gears y Macbook Keyboard, un banner de oferta y el CTA SFX.",
+      "tags": [],
+      "status": "pago",
+      "cta": "SFX",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgQg7mLSxaO",
+      "title": "Prompt de video inmobiliario con Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgQg7mLSxaO/",
+      "summary": "El autor ofrece el enlace y prompt para adaptar el recurso a marketing inmobiliario.",
+      "visual": "Intercala una reacción, una ventana de Claude y una transformación visual de un espacio interior.",
+      "tags": [],
+      "status": "creador",
+      "cta": "VIDEO",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgOkdu-MapZ",
+      "title": "Claude Copy Style",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgOkdu-MapZ/",
+      "summary": "Skill para estudiar cortes, ritmo y motion de una referencia y producir un video nuevo con ese estilo.",
+      "visual": "",
+      "tags": [
+        "Claude Code",
+        "HyperFrames",
+        "Copy Video Style"
+      ],
+      "status": "enlaces",
+      "cta": "STYLE",
+      "note": "",
+      "links": [
+        {
+          "title": "Claude Copy Style en GitHub",
+          "url": "https://github.com/jasonc00person/claude-copy-style",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "Df-zpohhRlW",
+      "title": "Craft Anything",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Df-zpohhRlW/",
+      "summary": "Reconstruye una web o una app a partir de una referencia y compara la nueva versión con la original.",
+      "visual": "",
+      "tags": [
+        "Craft Anything",
+        "Claude Code"
+      ],
+      "status": "enlaces",
+      "cta": "COPIA",
+      "note": "",
+      "links": [
+        {
+          "title": "Craft Anything en GitHub",
+          "url": "https://github.com/storytold/craft-anything",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DfUznLjRqyu",
+      "title": "FLOW para edición y animaciones",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DfUznLjRqyu/",
+      "summary": "Plugin presentado por The Asset Vault para editar material en DaVinci Resolve a partir de un encargo en Claude.",
+      "visual": "",
+      "tags": [
+        "/FLOW",
+        "DaVinci Resolve",
+        "Claude"
+      ],
+      "status": "enlaces",
+      "cta": "FLOW",
+      "note": "",
+      "links": [
+        {
+          "title": "Ficha pública",
+          "url": "https://ryanherrick.store/products/flow-auto-edit-reels-in-seconds",
+          "host": "ryanherrick.store"
+        }
+      ]
+    },
+    {
+      "id": "DgP5uLhoI6s",
+      "title": "ECC y la guía Arsenal",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/xabatz/reel/DgP5uLhoI6s/",
+      "summary": "@xabatz · Agentes, skills y flujos de trabajo para Claude Code.",
+      "visual": "",
+      "tags": [
+        "Claude Code",
+        "ECC"
+      ],
+      "status": "enlaces",
+      "cta": "ARSENAL",
+      "note": "",
+      "links": [
+        {
+          "title": "ECC en GitHub",
+          "url": "https://github.com/affaan-m/ECC",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgQz6T3xL1n",
+      "title": "Cinco repositorios para diseño web",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/pedroaitech/reel/DgQz6T3xL1n/",
+      "summary": "@pedroaitech · Cinco repositorios recomendados para diseño web asistido por IA.",
+      "visual": "",
+      "tags": [
+        "UI UX Pro Max",
+        "unslop",
+        "MotionSites",
+        "Astryx",
+        "Lenis"
+      ],
+      "status": "enlaces",
+      "cta": "PRETTY",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía PRETTY",
+          "url": "https://pedroai.dev/gift/5-repos-for-websites-that-look-designed/",
+          "host": "pedroai.dev"
+        }
+      ]
+    },
+    {
+      "id": "Dfhz0E1IBir",
+      "title": "@samuelinternetmoney · Edición de clips con IA",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/samuelinternetmoney/reel/Dfhz0E1IBir/",
+      "summary": "@samuelinternetmoney · Edición de clips con IA.",
+      "visual": "",
+      "tags": [
+        "Higgsfield"
+      ],
+      "status": "creador",
+      "cta": "SHORTS",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgOPFc-PgYn",
+      "title": "Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eightsenses.media/reel/DgOPFc-PgYn/",
+      "summary": "@eightsenses.media · Edición inmobiliaria de un clip de balcón con capas y sonido.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "skill de edición"
+      ],
+      "status": "pago",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Perfil de Eight Senses Media",
+          "url": "https://www.instagram.com/eightsenses.media/",
+          "host": "www.instagram.com"
+        },
+        {
+          "title": "Página del autor en Gumroad",
+          "url": "https://eightsensesmedia.gumroad.com/",
+          "host": "eightsensesmedia.gumroad.com"
+        }
+      ]
+    },
+    {
+      "id": "DgQD2p6RYr5",
+      "title": "Arquitectura de soluciones de IA",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/lautaronievas.ia/reel/DgQD2p6RYr5/",
+      "summary": "@lautaronievas.ia · Cómo identificar y priorizar procesos para agentes de IA. Confirmado en el video.",
+      "visual": "",
+      "tags": [
+        "Arquitectura de soluciones de IA",
+        "inventario de procesos",
+        "hoja de ruta de agentes"
+      ],
+      "status": "creador",
+      "cta": "MAPA",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgOEJm2RKBF",
+      "title": "Siete herramientas para Claude Code",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/chanti.dev/reel/DgOEJm2RKBF/",
+      "summary": "@chanti.dev · Flujo de desarrollo con agentes, pruebas, revisión de código, diseño y recursos visuales.",
+      "visual": "",
+      "tags": [
+        "Claude Code",
+        "cmux",
+        "Linear",
+        "MCP",
+        "Playwright MCP",
+        "CodeRabbit",
+        "Greptile",
+        "Mobbin MCP",
+        "fal.ai",
+        "Higgsfield",
+        "Hermes Agent",
+        "VPS"
+      ],
+      "status": "enlaces",
+      "cta": "CLAUDE",
+      "note": "",
+      "links": [
+        {
+          "title": "Fuente de Chanti",
+          "url": "https://github.com/devch-tech/chanti-docs/blob/main/claude-code/guia-7-herramientas-claude-code.pdf",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgQWN61hW74",
+      "title": "Negocio de SEO local con Claude",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/dani_llamazares/reel/DgQWN61hW74/",
+      "summary": "@dani_llamazares · Enseña tres herramientas para investigación, auditoría y visibilidad en buscadores de IA. Ahrefs y Semrush aparecen como comparación.",
+      "visual": "",
+      "tags": [
+        "Claude Code",
+        "Google Search Console MCP",
+        "DataForSEO",
+        "GEO Optimizer",
+        "Ahrefs",
+        "Semrush"
+      ],
+      "status": "creador",
+      "cta": "NEGOCIO",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df9LN8tAtIs",
+      "title": "AI Mastery",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/diego.nxt/reel/Df9LN8tAtIs/",
+      "summary": "@diego.nxt · Promoción de un curso de Diego Arroyo sobre edición, imágenes, guiones y webs con IA. Muestra resultados y temario.",
+      "visual": "",
+      "tags": [
+        "AI Mastery",
+        "Claude",
+        "agentes de IA",
+        "edición de video con IA"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgNl9I8SkTc",
+      "title": "Vercel Labs",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/gitrepo.es/reel/DgNl9I8SkTc/",
+      "summary": "@gitrepo.es · Agentes que operan aplicaciones mediante los controles de la interfaz. Nombre del repo pendiente de verificar.",
+      "visual": "",
+      "tags": [
+        "Vercel Labs",
+        "interfaces de accesibilidad"
+      ],
+      "status": "enlaces",
+      "cta": "AGENTE",
+      "note": "",
+      "links": [
+        {
+          "title": "Agent Desktop de Vercel Labs",
+          "url": "https://github.com/vercel-labs/agent-desktop",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgOKsECOHf3",
+      "title": "MAGI-2",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eriktaveras/reel/DgOKsECOHf3/",
+      "summary": "@eriktaveras · Promoción de un modelo de video que el autor presenta como disponible en Higgsfield.",
+      "visual": "",
+      "tags": [
+        "MAGI-2",
+        "Higgsfield"
+      ],
+      "status": "enlaces",
+      "cta": "MAGI",
+      "note": "",
+      "links": [
+        {
+          "title": "MAGI-2 en Higgsfield",
+          "url": "https://higgsfield.ai/blog/higgsfield-magi-2",
+          "host": "higgsfield.ai"
+        }
+      ]
+    },
+    {
+      "id": "DgHf0e1tAEJ",
+      "title": "Antes y después de una edición de motion",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DgHf0e1tAEJ/",
+      "summary": "Referencia de composición y efectos. El creador ofrece el archivo bruto para practicar.",
+      "visual": "Muestra el crudo junto a versiones con recorte del sujeto, fondos y motion. El texto ofrece el material de práctica con NIXX.",
+      "tags": [],
+      "status": "creador",
+      "cta": "nixx",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgMvxjBBzp1",
+      "title": "PhoneBox",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/andres.rodev/reel/DgMvxjBBzp1/",
+      "summary": "@andres.rodev · Panel desde Android con integración de tareas y permisos de Claude Code.",
+      "visual": "",
+      "tags": [
+        "PhoneBox",
+        "Claude Code",
+        "Android"
+      ],
+      "status": "enlaces",
+      "cta": "PANEL",
+      "note": "",
+      "links": [
+        {
+          "title": "Repositorio de PhoneBox",
+          "url": "https://github.com/ersinkoc/phonebox",
+          "host": "github.com"
+        },
+        {
+          "title": "Demostración oficial",
+          "url": "https://ersinkoc.github.io/phonebox/",
+          "host": "ersinkoc.github.io"
+        }
+      ]
+    },
+    {
+      "id": "Dfw5D0usSis",
+      "title": "Ganchos visuales en los primeros segundos",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Dfw5D0usSis/",
+      "summary": "El reel presenta una referencia de edición para sostener la atención al inicio.",
+      "visual": "El editor alterna encuadres del presentador, tipografía detrás del sujeto y una tarjeta de referencia de «Viral Talking Head».",
+      "tags": [],
+      "status": "pago",
+      "cta": "WORK",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgJhj2pB2ga",
+      "title": "@saamur.ai · Controles para auditar aplicaciones generadas con IA",
+      "category": "seguridad",
+      "categoryLabel": "Seguridad defensiva",
+      "source": "https://www.instagram.com/saamur.ai/reel/DgJhj2pB2ga/",
+      "summary": "@saamur.ai · Controles para auditar aplicaciones generadas con IA. El incidente citado no se verificó aquí.",
+      "visual": "",
+      "tags": [
+        "Lovable",
+        "Claude Code",
+        "vibe coding"
+      ],
+      "status": "creador",
+      "cta": "AUDITORIA",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DeUP-4pl-9f",
+      "title": "Recordly para grabaciones de pantalla",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DeUP-4pl-9f/",
+      "summary": "El autor presenta una herramienta de código abierto para producir capturas con acabado de tutorial.",
+      "visual": "Se alterna un presentador con la página de GitHub de Recordly, sus datos de repositorio y un ejemplo de grabación con cámara superpuesta.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "REPO",
+      "note": "",
+      "links": [
+        {
+          "title": "Recordly en GitHub",
+          "url": "https://github.com/webadderallorg/Recordly",
+          "host": "github.com"
+        },
+        {
+          "title": "Descargas oficiales",
+          "url": "https://github.com/webadderallorg/Recordly/releases",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "Dfg1iJ_s75u",
+      "title": "Recreación práctica de un estilo de edición",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Dfg1iJ_s75u/",
+      "summary": "Referencia de composición, motion graphics y efectos visuales para practicar en un clip.",
+      "visual": "El clip usa un set blanco, una persona en sillón, tipografía grande roja y tarjetas de videos con composición en capas.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgGZwanj0kB",
+      "title": "Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eightsenses.media/reel/DgGZwanj0kB/",
+      "summary": "@eightsenses.media · Edición de dos agentes inmobiliarios, animación de datos y fotos. Mismo CTA EDIT en otros reels del autor.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "skill de edición"
+      ],
+      "status": "enlaces",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de la skill",
+          "url": "https://www.instagram.com/p/DgOPFc-PgYn/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "DfSrDF-Riau",
+      "title": "Claude Code",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/viashaan/reel/DfSrDF-Riau/",
+      "summary": "@viashaan · Comparación del clip original con las capas de edición generadas por IA.",
+      "visual": "",
+      "tags": [
+        "Claude Code"
+      ],
+      "status": "creador",
+      "cta": "CAPTIONS",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgDuTGiEypd",
+      "title": "Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eightsenses.media/reel/DgDuTGiEypd/",
+      "summary": "@eightsenses.media · Texto detrás de la persona, efectos 3D y gráficos animados en un reel inmobiliario.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "skill de edición"
+      ],
+      "status": "enlaces",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de la skill",
+          "url": "https://www.instagram.com/p/DgOPFc-PgYn/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "Dfdc4fRSg9O",
+      "title": "Tu primer video con Claude Code",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/samvillaz/reel/Dfdc4fRSg9O/",
+      "summary": "@samvillaz · Presenta un banco de animaciones, un comando para recrearlas y un reel completo editado con Claude. After Effects y Premiere aparecen como comparación.",
+      "visual": "",
+      "tags": [
+        "Claude Code",
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "status": "enlaces",
+      "cta": "GUIA",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía de Samuel Villazana",
+          "url": "https://samvillaz-guia.netlify.app/",
+          "host": "samvillaz-guia.netlify.app"
+        },
+        {
+          "title": "Tutorial de Samuel",
+          "url": "https://www.youtube.com/watch?v=090PTuQWbAc",
+          "host": "www.youtube.com"
+        }
+      ]
+    },
+    {
+      "id": "DdrMUbOpQX0",
+      "title": "Código fuente de una interfaz web",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DdrMUbOpQX0/",
+      "summary": "El autor ofrece el código de la demostración visual mediante el CTA AI.",
+      "visual": "La computadora recorre tres páginas de estilo cinematográfico con personajes, efectos de entrada y textos de presentación.",
+      "tags": [],
+      "status": "creador",
+      "cta": "AI",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgKzVojwq5-",
+      "title": "Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eightsenses.media/reel/DgKzVojwq5-/",
+      "summary": "@eightsenses.media · Animación del perfil, tarjetas y fotos en un recorrido inmobiliario.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "skill de edición"
+      ],
+      "status": "enlaces",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de la skill",
+          "url": "https://www.instagram.com/p/DgOPFc-PgYn/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "DgKm0dVT8Km",
+      "title": "Glassy Dashboard V43",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgKm0dVT8Km/",
+      "summary": "Referencia de glassmorphism con tarjetas, capas transparentes y microinteracciones.",
+      "visual": "La demo presenta un panel oscuro con capas semitransparentes, una gráfica y tarjetas, junto al código.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfsjIgTj8-9",
+      "title": "Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eightsenses.media/reel/DfsjIgTj8-9/",
+      "summary": "@eightsenses.media · Cuatro personas y estilos de edición con la misma skill.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "skill de edición"
+      ],
+      "status": "enlaces",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de la skill",
+          "url": "https://www.instagram.com/p/DgOPFc-PgYn/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "Df9wMrTTC6K",
+      "title": "Efecto de refracción Liquid Glass",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Df9wMrTTC6K/",
+      "summary": "Muestra un recurso web destinado a distorsionar el contenido bajo una capa de vidrio.",
+      "visual": "La demo separa dos acabados mediante una línea, muestra refracción sobre el fondo y termina con un ejemplo de componente.",
+      "tags": [],
+      "status": "creador",
+      "cta": "GLASS",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfpxbLLO2_n",
+      "title": "GetLayers",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/textura.eu/reel/DfpxbLLO2_n/",
+      "summary": "@textura.eu · Presenta la galería de GetLayers, la copia de prompts para Claude y un vault para darle contexto al agente.",
+      "visual": "",
+      "tags": [
+        "GetLayers",
+        "Claude",
+        "Obsidian",
+        "prompts web"
+      ],
+      "status": "creador",
+      "cta": "Prompt",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgKe5YuzpaP",
+      "title": "Claude",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/eightsenses.media/reel/DgKe5YuzpaP/",
+      "summary": "@eightsenses.media · Muestra la instrucción a Claude, una versión exportada y gráficos superpuestos en un recorrido inmobiliario.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "dynamic-word-reels"
+      ],
+      "status": "enlaces",
+      "cta": "EDIT",
+      "note": "",
+      "links": [
+        {
+          "title": "Reel principal de la skill",
+          "url": "https://www.instagram.com/p/DgOPFc-PgYn/",
+          "host": "www.instagram.com"
+        }
+      ]
+    },
+    {
+      "id": "DfWWldaTQTz",
+      "title": "Agentes de IA",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/sahirveerancheri/reel/DfWWldaTQTz/",
+      "summary": "@sahirveerancheri · Recorrido de un portafolio con fondo animado, matriz de sistemas y transiciones. La descripción lo atribuye a un agente y el video no permite identificar el stack.",
+      "visual": "",
+      "tags": [
+        "Agentes de IA"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgJcOQPNODP",
+      "title": "unslop",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgJcOQPNODP/",
+      "summary": "Auditoría visual y cambios de tipografía, espacio y jerarquía con una skill de diseño.",
+      "visual": "",
+      "tags": [
+        "unslop",
+        "Claude Code"
+      ],
+      "status": "creador",
+      "cta": "DISEÑO",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dai_mKOJTk2",
+      "title": "Home lab",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/eriktaveras/reel/Dai_mKOJTk2/",
+      "summary": "@eriktaveras · Erik Taveras recorre su servidor casero y muestra cinco servicios de IA y agentes, junto con automatización, apps y herramientas de infraestructura.",
+      "visual": "",
+      "tags": [
+        "Home lab",
+        "contenedores",
+        "n8n",
+        "Chatwoot",
+        "Botpanel",
+        "Open WebUI",
+        "SearXNG",
+        "Firecrawl",
+        "HomeLab MCP",
+        "Ollama",
+        "Claude Code",
+        "Codex",
+        "Cap",
+        "Nextcloud",
+        "DocuSeal",
+        "AppFlowy",
+        "RomM",
+        "Ghost",
+        "Listmonk",
+        "Postiz",
+        "Mixpost",
+        "Forgejo",
+        "Supabase",
+        "Vaultwarden",
+        "Mattermost",
+        "Umami",
+        "Beszel",
+        "Uptime Kuma",
+        "Cloudflare Tunnel",
+        "Synology NAS"
+      ],
+      "status": "enlaces",
+      "cta": "AZUL",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía Home Lab",
+          "url": "https://comunidad.eriktaveras.com/resources/guia-monta-tu-primer-home-lab-desde-una-pc-de-100/",
+          "host": "comunidad.eriktaveras.com"
+        }
+      ]
+    },
+    {
+      "id": "DgFclb3utE7",
+      "title": "Kling Image 4.0",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/bachynskyi_ui/reel/DgFclb3utE7/",
+      "summary": "@bachynskyi_ui · Concepto de marca de gafas con fotografía de producto e imágenes para un sitio interactivo.",
+      "visual": "",
+      "tags": [
+        "Kling Image 4.0"
+      ],
+      "status": "creador",
+      "cta": "Site",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df3mHF_AZxj",
+      "title": "Hermes y Claude para agentes",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/Df3mHF_AZxj/",
+      "summary": "El presentador compara ambos asistentes y habla de trabajar con un objetivo y evaluar el resultado.",
+      "visual": "Grabación de un presentador al micrófono con rótulos «Hermes vs Claude» y menciones a objetivos de agente.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "HERMES",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía de Hermes",
+          "url": "https://comunidad.eriktaveras.com/resources/montar-agente-hermes-que-trabaje-sin-ti/",
+          "host": "comunidad.eriktaveras.com"
+        }
+      ]
+    },
+    {
+      "id": "DgC6ruhT2NZ",
+      "title": "Glassy Sidebar V10",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgC6ruhT2NZ/",
+      "summary": "Referencia de navegación lateral con transparencias y transiciones.",
+      "visual": "Barra de navegación de vidrio con estados compactos y expandidos, junto a un panel de código.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CODE",
+      "note": "",
+      "links": [
+        {
+          "title": "Demo de CodeXr UI",
+          "url": "https://codexrui.com/components/glassy-sidebar-v10",
+          "host": "codexrui.com"
+        }
+      ]
+    },
+    {
+      "id": "Dfqb7upT96E",
+      "title": "Asistentes de código y cupos de modelos",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/Dfqb7upT96E/",
+      "summary": "El reel presenta alternativas para usar asistentes con cupos que se renuevan. El rótulo ofrece una guía con la palabra CODE.",
+      "visual": "Una animación pixel art muestra iconos de plataformas, un ciclo de renovación y el mensaje final con CODE.",
+      "tags": [],
+      "status": "creador",
+      "cta": "CODE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dfm39HxTD33",
+      "title": "Cómo el autor explica el registro de empresas y el alcance de Business Agent",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/Dfm39HxTD33/",
+      "summary": "Cómo el autor explica el registro de empresas y el alcance de Business Agent. Sus condiciones no se verificaron aquí.",
+      "visual": "",
+      "tags": [
+        "ChatGPT",
+        "Business Hub",
+        "Business Agent"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df5EOoEsgzf",
+      "title": "Nueve apps con alternativa de código abierto",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Df5EOoEsgzf/",
+      "summary": "Alternativas de código abierto en generación de contenido y voz dentro de una lista de aplicaciones.",
+      "visual": "",
+      "tags": [
+        "Higgsfield",
+        "Open Higgsfield",
+        "ElevenLabs",
+        "Chatterbox"
+      ],
+      "status": "enlaces",
+      "cta": "GITHUB",
+      "note": "Nueve alternativas a herramientas de generación, dictado, agenda, soporte y grabación.",
+      "links": [
+        {
+          "title": "Open Higgsfield en GitHub",
+          "url": "https://github.com/wide-trace/open-higgsfield",
+          "host": "github.com"
+        },
+        {
+          "title": "OpenSEO en GitHub",
+          "url": "https://github.com/every-app/open-seo",
+          "host": "github.com"
+        },
+        {
+          "title": "Chatterbox",
+          "url": "https://github.com/resemble-ai/chatterbox",
+          "host": "github.com"
+        },
+        {
+          "title": "AppFlowy",
+          "url": "https://github.com/AppFlowy-IO/AppFlowy",
+          "host": "github.com"
+        },
+        {
+          "title": "Handy",
+          "url": "https://github.com/cjpais/Handy",
+          "host": "github.com"
+        },
+        {
+          "title": "Plane",
+          "url": "https://github.com/makeplane/plane",
+          "host": "github.com"
+        },
+        {
+          "title": "Cal.com",
+          "url": "https://github.com/calcom/cal.com",
+          "host": "github.com"
+        },
+        {
+          "title": "Chatwoot",
+          "url": "https://github.com/chatwoot/chatwoot",
+          "host": "github.com"
+        },
+        {
+          "title": "Cap",
+          "url": "https://github.com/CapSoftware/Cap",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DgD73HzOgD1",
+      "title": "Catálogo para elegir modelos locales según RAM y tarea",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DgD73HzOgD1/",
+      "summary": "Catálogo para elegir modelos locales según RAM y tarea. Las fichas muestran formato, fuentes y comandos de ejecución.",
+      "visual": "",
+      "tags": [
+        "Ollama",
+        "llama.cpp",
+        "LLM",
+        "NAS",
+        "GMKtec EVO-X2",
+        "Beelink SER9",
+        "GGUF",
+        "Gemma 4 26B-A4B",
+        "Nemotron 3.5 Bolt 74B-A9B",
+        "Hugging Face",
+        "Unsloth"
+      ],
+      "status": "enlaces",
+      "cta": "BIBLIOTECA",
+      "note": "",
+      "links": [
+        {
+          "title": "Biblioteca de modelos de Erik Taveras",
+          "url": "https://modelos.eriktaveras.com/",
+          "host": "modelos.eriktaveras.com"
+        }
+      ]
+    },
+    {
+      "id": "DgAjmKsjrFK",
+      "title": "The Prompts Factory",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgAjmKsjrFK/",
+      "summary": "Prompt para una animación de carga de portafolio.",
+      "visual": "",
+      "tags": [
+        "The Prompts Factory",
+        "Codex",
+        "Claude Code",
+        "Antigravity"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df-COEamtzK",
+      "title": "ECC",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/Df-COEamtzK/",
+      "summary": "Descripción del catálogo de agentes, skills y comandos de ECC.",
+      "visual": "",
+      "tags": [
+        "ECC",
+        "Claude Code"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgAE3dCgoZU",
+      "title": "Uso de principios visuales y de animación de Apple para orientar a Claude",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DgAE3dCgoZU/",
+      "summary": "Uso de principios visuales y de animación de Apple para orientar a Claude.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "skill de diseño de Apple sin identificar"
+      ],
+      "status": "creador",
+      "cta": "DISEÑO",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DgASn2YmVE2",
+      "title": "Builder CRM",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DgASn2YmVE2/",
+      "summary": "Bandeja multicanal con agente que responde, actualiza fichas y mueve el pipeline.",
+      "visual": "",
+      "tags": [
+        "Builder CRM",
+        "agente de IA",
+        "WhatsApp",
+        "Instagram",
+        "Messenger"
+      ],
+      "status": "enlaces",
+      "cta": "CRM",
+      "note": "",
+      "links": [
+        {
+          "title": "Builder CRM en GitHub",
+          "url": "https://github.com/diegovasquez-ai/builder-crm",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "Dfp8ogTTqmi",
+      "title": "Tab bar",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dfp8ogTTqmi/",
+      "summary": "Glosario de seis componentes y gestos para pedir una app clara a un agente. Incluye comparación de prompts.",
+      "visual": "",
+      "tags": [
+        "Tab bar",
+        "bottom sheet",
+        "FAB",
+        "snackbar",
+        "pull to refresh",
+        "swipe actions"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfzxGd3AilI",
+      "title": "Modern Web Guidance",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DfzxGd3AilI/",
+      "summary": "Skill que el reel atribuye a Google para recomendar prácticas actuales de frontend.",
+      "visual": "",
+      "tags": [
+        "Modern Web Guidance",
+        "Claude",
+        "ChatGPT",
+        "Cursor"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df97V8bNv9m",
+      "title": "Cinco librerías de UI para web",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Df97V8bNv9m/",
+      "summary": "El autor anuncia cinco librerías de diseño y desarrollo web. Falta extraer la lista exacta del video.",
+      "visual": "La pieza muestra tarjetas numeradas de librerías, ejemplos de UI parcialmente difuminados y el CTA UI.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "UI",
+      "note": "",
+      "links": [
+        {
+          "title": "Animate UI",
+          "url": "https://animate-ui.com/docs",
+          "host": "animate-ui.com"
+        },
+        {
+          "title": "Forge UI",
+          "url": "https://forgeui.in/",
+          "host": "forgeui.in"
+        },
+        {
+          "title": "Vengeance UI",
+          "url": "https://www.vengenceui.com/components",
+          "host": "www.vengenceui.com"
+        },
+        {
+          "title": "Uiverse",
+          "url": "https://uiverse.io/",
+          "host": "uiverse.io"
+        },
+        {
+          "title": "Uilora",
+          "url": "https://www.uilora.com/",
+          "host": "www.uilora.com"
+        }
+      ]
+    },
+    {
+      "id": "DeN2tyCoutB",
+      "title": "Coucou",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DeN2tyCoutB/",
+      "summary": "Monitor de agentes de programación para Windows.",
+      "visual": "",
+      "tags": [
+        "Coucou",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Antigravity",
+        "Copilot CLI",
+        "Muse Code",
+        "OpenCode",
+        "Amp",
+        "Hermes",
+        "Ollama",
+        "LM Studio"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Df0nm9StgUi",
+      "title": "Recurso de Kimi",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/Df0nm9StgUi/",
+      "summary": "La descripción da la palabra KIMI. El modelo y caso de uso exactos quedan por confirmar.",
+      "visual": "El reel contrapone tamaños de modelos, uso de CPU y un panel que simula recursos del equipo. Identifica a Kimi.",
+      "tags": [],
+      "status": "creador",
+      "cta": "KIMI",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dfg-BsnkXQU",
+      "title": "Couch TV",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/Dfg-BsnkXQU/",
+      "summary": "Demuestra una pantalla de inicio para Google TV, escenas y un mando en el teléfono, con un agente como ayuda de instalación.",
+      "visual": "",
+      "tags": [
+        "Couch TV",
+        "Google TV",
+        "Claude",
+        "GitHub"
+      ],
+      "status": "enlaces",
+      "cta": "COUCH",
+      "note": "",
+      "links": [
+        {
+          "title": "Couch TV en GitHub",
+          "url": "https://github.com/Seagey/couch-tv",
+          "host": "github.com"
+        },
+        {
+          "title": "Instalación oficial",
+          "url": "https://couchtv.joshuaseage.com/get",
+          "host": "couchtv.joshuaseage.com"
+        }
+      ]
+    },
+    {
+      "id": "DfxSLI8OX3C",
+      "title": "Aplicaciones Android en Windows",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DfxSLI8OX3C/",
+      "summary": "Trata la instalación de APK en Windows. La compatibilidad depende del método que se vea en el video.",
+      "visual": "Se ve una explicación en pantalla sobre aplicaciones Android en Windows y un escritorio con iconos de las utilidades.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DeCsA2CJDMD",
+      "title": "Muse Gadgets",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DeCsA2CJDMD/",
+      "summary": "Prototipo de hardware para integrarse con Muse. El reel menciona firmware y SDK.",
+      "visual": "",
+      "tags": [
+        "Muse Gadgets",
+        "Muse AI",
+        "ESP32",
+        "Raspberry Pi"
+      ],
+      "status": "enlaces",
+      "cta": "TAMAGOTCHI",
+      "note": "",
+      "links": [
+        {
+          "title": "Muse Gadget SDK",
+          "url": "https://github.com/facebookincubator/muse-gadget-sdk",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DfNsG-Mh7Uh",
+      "title": "IA para auditoría",
+      "category": "seguridad",
+      "categoryLabel": "Seguridad defensiva",
+      "source": "https://www.instagram.com/p/DfNsG-Mh7Uh/",
+      "summary": "Guía de auditoría con controles, revisores y pruebas de correcciones.",
+      "visual": "",
+      "tags": [
+        "IA para auditoría",
+        "prompts de revisión"
+      ],
+      "status": "creador",
+      "cta": "VIBE",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfreYlngBtt",
+      "title": "ElevenLabs",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DfreYlngBtt/",
+      "summary": "Demostración de síntesis de voz y doblaje local. Nombre del repositorio pendiente.",
+      "visual": "",
+      "tags": [
+        "ElevenLabs",
+        "alternativa local sin identificar"
+      ],
+      "status": "enlaces",
+      "cta": "VOZ",
+      "note": "",
+      "links": [
+        {
+          "title": "VoiceStudio de debpalash",
+          "url": "https://github.com/debpalash/voicestudio",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DfsK-BuFCjk",
+      "title": "Diseño de un asistente con modelo, agente, herramientas y memoria",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DfsK-BuFCjk/",
+      "summary": "Diseño de un asistente con modelo, agente, herramientas y memoria.",
+      "visual": "",
+      "tags": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "Hermes Agent",
+        "OpenClaw",
+        "skills",
+        "memoria"
+      ],
+      "status": "creador",
+      "cta": "JARVIS",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfP-Gi6hUEc",
+      "title": "Link AI",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DfP-Gi6hUEc/",
+      "summary": "Vista silenciosa de Link AI en un entorno local, con catálogo de modelos, precios en rupias, claves, límites y trazabilidad de solicitudes.",
+      "visual": "",
+      "tags": [
+        "Link AI",
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek",
+        "API unificada"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfFwtYThM52",
+      "title": "Prototipo para responder y agendar citas según disponibilidad",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/DfFwtYThM52/",
+      "summary": "Prototipo para responder y agendar citas según disponibilidad.",
+      "visual": "",
+      "tags": [
+        "Claude Code",
+        "Meta",
+        "OpenRouter",
+        "Cal.com",
+        "WhatsApp"
+      ],
+      "status": "creador",
+      "cta": "WHATSAPP",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DfNBVUroUTO",
+      "title": "Librerías de UI animada",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DfNBVUroUTO/",
+      "summary": "La descripción identifica Vengeance UI y Animate UI entre cinco opciones de componentes para web.",
+      "visual": "Una escena de escritorio sirve de fondo a los rótulos de cinco bibliotecas. Uno de los ejemplos identificables es Animate UI.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "De_8IGaqlxI",
+      "title": "OpenWA",
+      "category": "automatizacion",
+      "categoryLabel": "Automatización y SEO",
+      "source": "https://www.instagram.com/p/De_8IGaqlxI/",
+      "summary": "Explica una API autohospedada no oficial para WhatsApp y señala en la documentación cómo se integra con agentes mediante MCP.",
+      "visual": "",
+      "tags": [
+        "OpenWA",
+        "WhatsApp",
+        "MCP",
+        "n8n",
+        "Typebot",
+        "API REST",
+        "webhooks"
+      ],
+      "status": "enlaces",
+      "cta": "WHATSAPP",
+      "note": "",
+      "links": [
+        {
+          "title": "Documentación de OpenWA",
+          "url": "https://docs.open-wa.org/",
+          "host": "docs.open-wa.org"
+        },
+        {
+          "title": "Integración MCP",
+          "url": "https://docs.open-wa.org/integrations/mcp",
+          "host": "docs.open-wa.org"
+        }
+      ]
+    },
+    {
+      "id": "DezdyjyR2Xl",
+      "title": "CleanYourTV",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DezdyjyR2Xl/",
+      "summary": "Explica cómo personaliza un Google TV con un agente y ADB. Muestra respaldo, aprobación de cambios y comparación antes y después.",
+      "visual": "",
+      "tags": [
+        "CleanYourTV",
+        "Android TV",
+        "Google TV",
+        "Claude Code",
+        "ADB",
+        "launcher",
+        "GitHub"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DezgfPTRlZI",
+      "title": "Pruebas de carga para APIs",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DezgfPTRlZI/",
+      "summary": "Introduce k6, Locust y Artillery para medir latencia y capacidad bajo concurrencia controlada.",
+      "visual": "Las tarjetas muestran una latencia de ejemplo, pruebas de pico, estrés y resistencia, y una curva de latencia ante carga.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DezFLnGtC3u",
+      "title": "GitHub desde cero",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DezFLnGtC3u/",
+      "summary": "Guía para aprender GitHub con ejercicios y un recorrido progresivo.",
+      "visual": "Las animaciones explican versiones, pull requests y el cierre de un flujo de cambios con Git y GitHub.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "GITHUB",
+      "note": "",
+      "links": [
+        {
+          "title": "Guía de MenteOut",
+          "url": "https://menteout-ai.github.io/desde-cero-guia/",
+          "host": "menteout-ai.github.io"
+        }
+      ]
+    },
+    {
+      "id": "DeakmtrObxH",
+      "title": "Concat para edición de clips",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DeakmtrObxH/",
+      "summary": "El video presenta Concat mediante un personaje animado y muestra su dirección en pantalla. La descripción adjunta también ofrece formación para YouTube.",
+      "visual": "El personaje azul presenta Concat y alterna con cartelas sobre marca de agua, cuentas y suscripciones. El cierre muestra concatenate.pages.dev.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CLASE",
+      "note": "La clase principal cubre YouTube sin cámara. El regalo es una segunda clase de miniaturas con IA.",
+      "links": [
+        {
+          "title": "Sitio mostrado en el reel",
+          "url": "https://concatenate.pages.dev/",
+          "host": "concatenate.pages.dev"
+        },
+        {
+          "title": "Clase de YouTube",
+          "url": "https://www.youtube.com/live/T-DVH4JkggM",
+          "host": "www.youtube.com"
+        },
+        {
+          "title": "Clase de miniaturas con IA",
+          "url": "https://www.youtube.com/live/L0y056IljYs",
+          "host": "www.youtube.com"
+        }
+      ]
+    },
+    {
+      "id": "DeVGgrtTGeJ",
+      "title": "Edición en CapCut desde ChatGPT",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DeVGgrtTGeJ/",
+      "summary": "La voz y los rótulos presentan una integración para preparar una pieza, revisarla en CapCut y exportarla después.",
+      "visual": "Se ve la pantalla de exportación, una vista del editor y el rótulo que atribuye a ChatGPT una parte de la edición de CapCut.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "CAPCUT",
+      "note": "",
+      "links": [
+        {
+          "title": "CapCut en ChatGPT",
+          "url": "https://www.capcut.com/mcp/chatgpt",
+          "host": "www.capcut.com"
+        },
+        {
+          "title": "Guía oficial de CapCut",
+          "url": "https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt",
+          "host": "www.capcut.com"
+        }
+      ]
+    },
+    {
+      "id": "DeU_PYAuuW4",
+      "title": "Grokbot",
+      "category": "agentes",
+      "categoryLabel": "Agentes y código",
+      "source": "https://www.instagram.com/p/DeU_PYAuuW4/",
+      "summary": "Integración de agentes de programación con Grokbot.",
+      "visual": "",
+      "tags": [
+        "Grokbot",
+        "Claude Code",
+        "Codex"
+      ],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DeUztk-Sjc9",
+      "title": "Triage de malware en Windows",
+      "category": "seguridad",
+      "categoryLabel": "Seguridad defensiva",
+      "source": "https://www.instagram.com/p/DeUztk-Sjc9/",
+      "summary": "Recurso de diagnóstico con Visor de eventos y VirusTotal para analizar indicios en un equipo.",
+      "visual": "El montaje pasa por indicios visuales, un registro de Windows y una pantalla de VirusTotal. La demostración se centra en diagnóstico.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DeSVjvjjAVz",
+      "title": "Homelab con router, mini PC y NAS",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DeSVjvjjAVz/",
+      "summary": "Presenta un mini rack con MikroTik, ThinkCentre y almacenamiento de red para alojar servicios.",
+      "visual": "Se distinguen un rack compacto, equipo de red, un ThinkCentre y un NAS. La demostración incluye el respaldo como parte de la infraestructura.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DeR-1_cm_Xs",
+      "title": "9Drive y varias cuentas de Google Drive",
+      "category": "sistemas",
+      "categoryLabel": "Sistemas y software",
+      "source": "https://www.instagram.com/p/DeR-1_cm_Xs/",
+      "summary": "El reel describe un panel para consultar capacidad y manejar archivos en varias cuentas.",
+      "visual": "El explicador usa el logo de Drive, un panel de capacidad y una comparación entre MultiCloud y 9Drive.",
+      "tags": [],
+      "status": "enlaces",
+      "cta": "DRIVE",
+      "note": "",
+      "links": [
+        {
+          "title": "9Drive en GitHub",
+          "url": "https://github.com/zenhosta/9drive",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "DeMDNqETYO4",
+      "title": "Prompts para poses y variaciones de imagen",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DeMDNqETYO4/",
+      "summary": "Enseña a adjuntar una foto en ChatGPT y variar poses, encuadres y luz con etiquetas cortas.",
+      "visual": "",
+      "tags": [
+        "ChatGPT",
+        "prompts de imagen",
+        "bokeh",
+        "motion blur"
+      ],
+      "status": "enlaces",
+      "cta": "GPT",
+      "note": "",
+      "links": [
+        {
+          "title": "Enlace gratuito enviado por Kukuh",
+          "url": "https://links.dibales.ai/7b23722e-3fe6-402c-851e-4d3825459575",
+          "host": "links.dibales.ai"
+        },
+        {
+          "title": "Paquete completo anunciado",
+          "url": "https://links.dibales.ai/a27e5210-e67f-4742-b57c-d2bec1a3cfd5",
+          "host": "links.dibales.ai"
+        }
+      ]
+    },
+    {
+      "id": "Df0GOGxxUFY",
+      "title": "Microinteracciones en tarjetas digitales",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Df0GOGxxUFY/",
+      "summary": "Referencia de diseño para animación de tarjetas y transiciones suaves.",
+      "visual": "Se ve código junto a un iPhone con una app financiera violeta. Las tarjetas cambian de tamaño y posición durante la interacción.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dgb72Hjxkuw",
+      "title": "Biblioteca de webs 3D interactivas",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/Dgb72Hjxkuw/",
+      "summary": "Lumette ofrece una galería de sitios como referencia de movimiento y diseño.",
+      "visual": "El presentador recorre varios sitios interactivos, con ejemplos de retrato, producto y movimiento 3D.",
+      "tags": [],
+      "status": "pago",
+      "cta": "SITE",
+      "note": "Lumette muestra una biblioteca de sitios interactivos 3D. La página pública permite explorar la colección y muestra la licencia de pago.",
+      "links": [
+        {
+          "title": "Colección de Lumette",
+          "url": "https://lumette.ai/",
+          "host": "lumette.ai"
+        }
+      ]
+    },
+    {
+      "id": "DglWY0kizQH",
+      "title": "Recursos visuales locales para una web",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DglWY0kizQH/",
+      "summary": "El creador afirma que generó imágenes y videos en su equipo y ofrece una comunidad con el flujo.",
+      "visual": "Alterna un sitio de interiores, una explicación a cámara y ejemplos de estancias. El reel atribuye imágenes y videos al flujo local y menciona Claude aparte.",
+      "tags": [],
+      "status": "pago",
+      "cta": "WEB",
+      "note": "Valladares muestra una web hecha con imágenes y videos generados en local. Idea Stack es su comunidad de pago.",
+      "links": [
+        {
+          "title": "Comunidad Idea Stack",
+          "url": "https://www.skool.com/idea-stack-6277/about",
+          "host": "www.skool.com"
+        }
+      ]
+    },
+    {
+      "id": "DglRhaiB4Bb",
+      "title": "Queueholt y turnos de atención",
+      "category": "diseno",
+      "categoryLabel": "Diseño y web",
+      "source": "https://www.instagram.com/p/DglRhaiB4Bb/",
+      "summary": "Simulación visual de organización de colas, disponibilidad y devoluciones de llamadas.",
+      "visual": "El dashboard muestra estados de agentes, lista de llamadas, devoluciones y gráficas de carga de atención. Debajo se ve una referencia de código.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "Dfk0_yepFXc",
+      "title": "Timelapse de edición profesional",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/Dfk0_yepFXc/",
+      "summary": "Referencia del proceso de postproducción condensado en 25 segundos.",
+      "visual": "El editor alterna una línea de tiempo, la reproducción de una pieza vertical con rótulos y una vista de su espacio de trabajo.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DegU8JmxGeA",
+      "title": "Automatización del montaje",
+      "category": "video",
+      "categoryLabel": "Video y sonido",
+      "source": "https://www.instagram.com/p/DegU8JmxGeA/",
+      "summary": "El creador describe un editor que delega parte de su trabajo repetitivo. Herramienta por identificar en el video.",
+      "visual": "La creadora filma su escritorio. En el monitor se ve un video vertical, paneles de trabajo y varias pistas en una línea de tiempo.",
+      "tags": [],
+      "status": "reel",
+      "cta": "",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "De73HCiCE2l",
+      "title": "Agents Deck",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/brushknight/reel/De73HCiCE2l/",
+      "summary": "@brushknight · Pantallas para supervisar agentes y contestar solicitudes mediante Wi-Fi.",
+      "visual": "",
+      "tags": [
+        "Agents Deck",
+        "ESP32",
+        "Waveshare"
+      ],
+      "status": "enlaces",
+      "cta": "agent",
+      "note": "",
+      "links": [
+        {
+          "title": "Agents Deck de brushknight",
+          "url": "https://github.com/brushknight/agents-deck",
+          "host": "github.com"
+        }
+      ]
+    },
+    {
+      "id": "Deco7q_O2AQ",
+      "title": "GMKtec EVO-X2",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/eriktaveras/reel/Deco7q_O2AQ/",
+      "summary": "@eriktaveras · Cuatro modelos en un equipo local, con tareas de razonamiento, clasificación, recuperación y transcripción. Nombres cotejados en pantalla.",
+      "visual": "",
+      "tags": [
+        "GMKtec EVO-X2",
+        "Ornith-1.5 35B-A3B",
+        "Qwen3.5-4B",
+        "Qwen3-Embedding 0.6B",
+        "Whisper Large V3 Turbo",
+        "whisper.cpp",
+        "Hermes Agent",
+        "n8n",
+        "RAG"
+      ],
+      "status": "creador",
+      "cta": "LOCAL",
+      "note": "",
+      "links": []
+    },
+    {
+      "id": "DexijWhCDIe",
+      "title": "Agents Deck",
+      "category": "modelos",
+      "categoryLabel": "Modelos e IA local",
+      "source": "https://www.instagram.com/p/DexijWhCDIe/",
+      "summary": "Panel físico conectado a herramientas para agentes.",
+      "visual": "",
+      "tags": [
+        "Agents Deck",
+        "ESP32",
+        "herdr",
+        "cmux",
+        "orca"
+      ],
+      "status": "enlaces",
+      "cta": "deck",
+      "note": "",
+      "links": [
+        {
+          "title": "Agents Deck en GitHub",
+          "url": "https://github.com/brushknight/agents-deck",
+          "host": "github.com"
+        }
+      ]
+    }
+  ]
+}
