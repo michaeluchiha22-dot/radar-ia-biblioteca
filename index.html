@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101210">
-  <meta name="description" content="Explora 153 reels de inteligencia artificial con sus guías, herramientas y repositorios.">
+  <meta name="description" content="Explora 153 reels de inteligencia artificial con transcripciones, texto en pantalla y enlaces a sus recursos.">
   <meta property="og:title" content="Radar IA · Biblioteca de reels">
   <meta property="og:description" content="Explora 153 reels de IA, organizados en siete categorías, y encuentra los recursos de cada ficha.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://www.instagram.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>Radar IA · Biblioteca de reels</title>
-  <link rel="stylesheet" href="./radar.css">
-  <script defer src="./radar.js"></script>
+  <link rel="stylesheet" href="./radar.css?v=2">
+  <script defer src="./radar.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#explorar">Ir al catálogo</a>
@@ -121,6 +121,19 @@
             <button id="save" class="button" aria-pressed="false">Guardar ficha</button>
             <button id="share-detail" class="button">Copiar enlace</button>
           </div>
+          <section class="detail-evidence" aria-label="Audio y texto en pantalla">
+            <details class="evidence" id="audio-section" hidden>
+              <summary>Transcripción completa</summary>
+              <p class="evidence-caption">Transcripción automática del audio original con marcas de tiempo.</p>
+              <div class="evidence-text" id="audio-text"></div>
+            </details>
+            <p class="evidence-caption" id="audio-status" hidden></p>
+            <details class="evidence" id="screen-section" hidden>
+              <summary id="screen-label">Texto extraído de la pantalla</summary>
+              <p class="evidence-caption" id="screen-caption"></p>
+              <div class="evidence-text" id="screen-text"></div>
+            </details>
+          </section>
           <h3>Recursos de la ficha</h3>
           <ul id="links" class="resource-list"></ul>
           <p id="cta" hidden></p>

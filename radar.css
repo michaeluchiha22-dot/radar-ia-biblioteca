@@ -129,6 +129,14 @@ dialog::backdrop { background: #090c09bf; backdrop-filter: blur(4px); }
 .note { background: var(--panel); padding: .58rem .7rem; border-left: 2px solid var(--lime); }
 .detail-actions { margin: .9rem 0; }
 .detail-actions [aria-pressed="true"] { color: var(--lime); border-color: #8aa465; }
+.detail-evidence { display: grid; gap: .5rem; margin: .88rem 0; }
+.evidence { min-width: 0; border: 1px solid var(--line); border-radius: .65rem; background: var(--panel); }
+.evidence summary { padding: .67rem .75rem; font-weight: 700; cursor: pointer; }
+.evidence summary::marker { color: var(--lime); }
+.evidence[open] summary { border-bottom: 1px solid var(--line); }
+.evidence-caption { font-size: .875rem; margin: 0; color: var(--light); }
+.evidence .evidence-caption { padding: .7rem .75rem 0; }
+.evidence-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.65; padding: .7rem .75rem .85rem; }
 .detail-info h3 { margin: .82rem 0 .3rem; }
 .resource-list { padding: 0; list-style: none; margin: 0; }
 .resource-list a { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .58rem 0; border-bottom: 1px solid var(--line); }

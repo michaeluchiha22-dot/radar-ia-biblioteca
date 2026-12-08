@@ -216,6 +216,24 @@ function showItem(id) {
   $("note").hidden = !item.note;
   $("visual").textContent = item.visual;
   $("visual-section").hidden = !item.visual || item.visual === item.summary;
+  const narrated = item.audio?.state === "voice";
+  $("audio-section").open = false;
+  $("audio-section").hidden = !narrated;
+  $("audio-text").textContent = item.audio?.text || "";
+  $("audio-status").hidden = narrated;
+  $("audio-status").textContent = item.audio?.state === "no_track"
+    ? "El archivo analizado no tiene pista de audio."
+    : item.audio?.state === "no_voice"
+      ? "La transcripción automática no detectó voz clara en este reel."
+      : "Transcripción de audio no disponible.";
+  $("screen-section").open = false;
+  $("screen-section").hidden = !item.screenText;
+  const screenNotes = item.screenKind === "notes";
+  $("screen-label").textContent = screenNotes ? "Notas de pantalla" : "Texto extraído de la pantalla";
+  $("screen-caption").textContent = screenNotes
+    ? "Observaciones de los fotogramas revisados."
+    : "Lectura automática de fotogramas. Algunos rótulos pueden aparecer incompletos.";
+  $("screen-text").textContent = item.screenText || "";
   const frame = textElement("iframe");
   const sourceType = item.source.includes("/reel/") ? "reel" : "p";
   frame.src = "https://www.instagram.com/" + sourceType + "/" + item.id + "/embed/";
@@ -303,7 +321,7 @@ function bind() {
 }
 
 async function start() {
-  const response = await fetch("./catalogo-publico.json");
+  const response = await fetch("./catalogo-publico.json?v=2");
   if (!response.ok) throw new Error("Catálogo no disponible");
   const catalog = await response.json();
   items = catalog.items;
