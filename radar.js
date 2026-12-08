@@ -142,8 +142,9 @@ function makeCard(item) {
   cover.append(textElement("span", item.categoryLabel, "cover-label"), play);
 
   const body = textElement("div", null, "card-main");
-  const status = textElement("span", labels[item.status], "status");
-  status.dataset.state = item.status;
+  const received = item.received && item.status !== "pago";
+  const status = textElement("span", received ? "Material recibido" : labels[item.status], "status");
+  status.dataset.state = received ? "enlaces" : item.status;
   const heading = textElement("h3");
   heading.append(button(item.title, null, view));
   const tags = textElement("div", null, "tags");
@@ -153,7 +154,8 @@ function makeCard(item) {
   bookmark.append(textElement("span"));
   setBookmarkAppearance(bookmark, item.id);
   const footer = textElement("div", null, "card-footer");
-  footer.append(textElement("small", item.links.length === 1 ? "1 enlace" : item.links.length ? item.links.length + " enlaces" : "Ficha del reel"), bookmark);
+  const linkCount = item.resourceCount;
+  footer.append(textElement("small", linkCount === 1 ? "1 enlace" : linkCount ? linkCount + " enlaces" : "Ficha del reel"), bookmark);
   body.append(status, heading, textElement("p", item.summary), tags, footer);
   card.append(cover, body);
   return card;
@@ -162,14 +164,20 @@ function makeCard(item) {
 function filteredItems() {
   const words = normalize($("search").value).trim().split(/\s+/).filter(Boolean);
   const status = $("status").value;
+  const statusMatches = (item) => {
+    if (status === "enlaces") return item.resourceCount > 0;
+    if (status === "recibidos") return item.received;
+    if (status === "creador" && item.received) return false;
+    return !status || item.status === status;
+  };
   const matches = items.filter((item) => (
     (!selection.category || item.category === selection.category) &&
     (!selection.favorites || favorites.has(item.id)) &&
-    (!status || (status === "enlaces" ? item.links.length > 0 : item.status === status)) &&
+    statusMatches(item) &&
     words.every((word) => item.search.includes(word))
   ));
   if ($("sort").value === "titulo") matches.sort((a, b) => collator.compare(a.title, b.title));
-  if ($("sort").value === "enlaces") matches.sort((a, b) => b.links.length - a.links.length);
+  if ($("sort").value === "enlaces") matches.sort((a, b) => b.resourceCount - a.resourceCount);
   return matches;
 }
 
@@ -208,7 +216,8 @@ function showItem(id) {
   const dialog = $("detail");
   if (!dialog.open) opener = document.activeElement;
   openedId = item.id;
-  $("detail-category").textContent = item.categoryLabel + " · " + labels[item.status];
+  $("detail-category").textContent = item.categoryLabel + " · " +
+    (item.received && item.status !== "pago" ? "Material recibido" : labels[item.status]);
   $("detail-title").textContent = item.title;
   $("summary").textContent = item.summary;
   $("tags").replaceChildren(...tagsFor(item));
@@ -242,15 +251,20 @@ function showItem(id) {
   frame.allowFullscreen = true;
   frame.referrerPolicy = "strict-origin-when-cross-origin";
   $("media").replaceChildren(frame, externalLink(item.source, "Abrir en Instagram", "button"));
-  const links = item.links.map((resource) => {
+  const links = [...item.attachments, ...item.links].map((resource) => {
     const link = externalLink(resource.url);
-    link.append(textElement("span", resource.title), textElement("small", resource.host.replace(/^www\./, "")));
+    const label = textElement("span", resource.title);
+    if (resource.access === "private") label.append(textElement("span", "Acceso privado", "access-label"));
+    const host = resource.host || new URL(resource.url).hostname;
+    link.append(label, textElement("small", host.replace(/^www\./, "")));
     const li = textElement("li");
     li.append(link);
     return li;
   });
+  $("resources-title").textContent = item.received ? "Material recibido" : "Recursos de la ficha";
   $("links").replaceChildren(...links);
-  $("cta").hidden = !item.cta && links.length > 0;
+  $("private-note").hidden = !item.attachments.some((resource) => resource.access === "private");
+  $("cta").hidden = item.received || (!item.cta && links.length > 0);
   $("cta").textContent = item.cta ?
     "Palabra indicada por el creador en el reel: «" + item.cta + "»." :
     "El contenido de esta ficha está en el reel original.";
@@ -321,18 +335,22 @@ function bind() {
 }
 
 async function start() {
-  const response = await fetch("./catalogo-publico.json?v=2");
+  const response = await fetch("./catalogo-publico.json?v=3");
   if (!response.ok) throw new Error("Catálogo no disponible");
   const catalog = await response.json();
   items = catalog.items;
   categories = catalog.categories;
   for (const item of items) {
-    item.search = normalize([item.title, item.categoryLabel, item.summary, item.visual, item.note, item.cta, ...item.tags, ...item.links.map((link) => link.title)].join(" "));
+    item.attachments ??= [];
+    item.resourceCount = item.links.length + item.attachments.length;
+    const titles = [...item.links, ...item.attachments].map((link) => link.title);
+    item.search = normalize([item.title, item.categoryLabel, item.summary, item.visual, item.note, item.cta, ...item.tags, ...titles].join(" "));
     byId.set(item.id, item);
   }
   $("stat-reels").textContent = String(items.length);
   $("stat-categories").textContent = String(categories.length);
-  $("stat-links").textContent = String(items.reduce((total, row) => total + row.links.length, 0));
+  $("stat-links").textContent = String(items.reduce((total, row) =>
+    total + row.links.length + row.attachments.filter((link) => link.access === "original").length, 0));
   favorites = storedFavorites();
   const params = new URLSearchParams(location.search);
   const sharedId = params.get("reel");

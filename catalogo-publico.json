@@ -62,6 +62,8 @@
         "Higgsfield"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "EDITOR",
       "note": "",
       "links": [
@@ -88,6 +90,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -108,6 +112,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -128,6 +134,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "GRATIS",
       "note": "",
       "links": [
@@ -159,6 +167,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "VIDEO",
       "note": "",
       "links": []
@@ -186,6 +196,8 @@
         "API unificada"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "IA",
       "note": "",
       "links": [
@@ -217,6 +229,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -237,6 +251,8 @@
       "screenKind": "notes",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "TENDENCIAS",
       "note": "",
       "links": [
@@ -263,6 +279,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Abrir los 3 enlaces originales de entrega",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.1iwd0puyngaz",
+          "access": "private"
+        }
+      ],
       "cta": "CapCut",
       "note": "",
       "links": []
@@ -283,6 +307,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "CORREO",
       "note": "Mailflare coincide con varias funciones mostradas. El autor todavía no ha confirmado el nombre de su herramienta.",
       "links": [
@@ -314,6 +340,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -334,6 +362,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -354,6 +384,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "PLUGIN",
       "note": "",
       "links": [
@@ -400,6 +432,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": true,
+      "attachments": [],
       "cta": "Abstract",
       "note": "Motion Buoy ofrece el proyecto .aep editable para After Effects 2027. El precio aparece en Gumroad.",
       "links": [
@@ -426,6 +460,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": [
@@ -452,6 +488,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -472,6 +510,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "FREEVIDEO",
       "note": "",
       "links": [
@@ -498,6 +538,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -518,6 +560,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "ARGON",
       "note": "",
       "links": [
@@ -549,6 +593,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "LIBRARY",
       "note": "",
       "links": [
@@ -580,6 +626,8 @@
       "screenKind": "notes",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "FRAMES",
       "note": "",
       "links": [
@@ -606,6 +654,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -626,6 +676,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "plugin",
       "note": "",
       "links": [
@@ -652,6 +704,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "Skill",
       "note": "",
       "links": []
@@ -672,6 +726,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Guía de motion de marca con Claude Code · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.tj2f2jaieskd",
+          "access": "private"
+        }
+      ],
       "cta": "GUIA",
       "note": "",
       "links": []
@@ -692,6 +754,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "DESIGN",
       "note": "",
       "links": []
@@ -712,6 +776,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Guía de cinco plugins de AILAB · PDF original",
+          "url": "https://drive.google.com/file/d/1dRHQNQ7qnlMq5AeIJ4u1e65Uvk1cNxL4/view",
+          "access": "original"
+        }
+      ],
       "cta": "CLAUDE",
       "note": "AILAB comparte una guía de cinco plugins con sus comandos de instalación.",
       "links": []
@@ -732,6 +804,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "FIRECRAWL",
       "note": "",
       "links": [
@@ -758,6 +832,24 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Transcripción completa de la masterclass · TXT",
+          "url": "https://drive.google.com/file/d/1XjVj-xyTquWRksO7yM87qLC1Ek2_QGNi/view",
+          "access": "private"
+        },
+        {
+          "title": "Índice de la masterclass · Markdown",
+          "url": "https://docs.google.com/document/d/1vVHnz4jzdeNmtOsLZKwuMzEGjOgEfx5l/edit",
+          "access": "private"
+        },
+        {
+          "title": "Curso de SEO local · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.8bzuppm1ja5t",
+          "access": "private"
+        }
+      ],
       "cta": "NEGOCIO",
       "note": "El video recorre cinco pasos: elegir un nicho, diagnosticar una ficha de Google Maps, preparar la propuesta, optimizar la ficha y ofrecer seguimiento recurrente.",
       "links": [
@@ -794,6 +886,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": [
@@ -820,6 +914,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "REANIMAR",
       "note": "",
       "links": [
@@ -846,6 +942,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "GUÍA",
       "note": "",
       "links": []
@@ -866,6 +964,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -886,6 +986,19 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Carpeta original de Harness² Google",
+          "url": "https://drive.google.com/drive/folders/1g59cFD6KE4L6wFOLnV-gXglc-46MmLXC",
+          "access": "original"
+        },
+        {
+          "title": "Guía Harness² Google · PDF original",
+          "url": "https://drive.google.com/file/d/1UsRTeEtR7L1r9sacIlibEXkcDznDXpW6/view",
+          "access": "original"
+        }
+      ],
       "cta": "GOOGLE",
       "note": "Agustín comparte la guía Harness² Google para configurar el agente.",
       "links": []
@@ -906,6 +1019,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -926,6 +1041,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -946,6 +1063,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -972,6 +1091,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "CLAUDE",
       "note": "",
       "links": [
@@ -1003,6 +1124,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": false,
+      "attachments": [],
       "cta": "SAAS",
       "note": "",
       "links": []
@@ -1023,6 +1146,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "LOGO",
       "note": "",
       "links": [
@@ -1064,6 +1189,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -1084,6 +1211,29 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Rensei · Los dos packs originales",
+          "url": "https://drive.google.com/drive/folders/1NJJweWqWULuhMuGBkYZ5tqHCnCtni9lr",
+          "access": "original"
+        },
+        {
+          "title": "Rensei · Selección de 46 sonidos",
+          "url": "https://drive.google.com/drive/folders/1V_9VjJ59W-YqhAVZJLUDaNq3gQ4yD_DF",
+          "access": "original"
+        },
+        {
+          "title": "Rensei · Pack completo para descargar en Drive",
+          "url": "https://drive.google.com/drive/folders/1b8jtqlIuJl2-RCGSEyoBiJzyMeM7sAF-",
+          "access": "original"
+        },
+        {
+          "title": "Enlace original de Rensei · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.qbz3f9fqhqf0",
+          "access": "private"
+        }
+      ],
       "cta": "SFX",
       "note": "Rensei ofrece dos colecciones: una selección de 46 efectos y un segundo pack de 4.100 archivos en 106 carpetas. El acceso se solicita en el reel.",
       "links": []
@@ -1104,6 +1254,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "DOMINIO",
       "note": "",
       "links": [
@@ -1140,6 +1292,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "CLAUDE",
       "note": "",
       "links": [
@@ -1166,6 +1320,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "SAUCE",
       "note": "",
       "links": []
@@ -1186,6 +1342,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "WEB",
       "note": "",
       "links": []
@@ -1206,6 +1364,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "MODS",
       "note": "",
       "links": []
@@ -1226,6 +1386,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": [
@@ -1257,6 +1419,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "INSTAGRAM",
       "note": "",
       "links": [
@@ -1283,6 +1447,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "WEBSITE",
       "note": "",
       "links": []
@@ -1303,6 +1469,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "MAC",
       "note": "",
       "links": [
@@ -1329,6 +1497,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Guía de Graphify · PDF original",
+          "url": "https://drive.google.com/file/d/1cPIUcCWuA_pek8qS407I0S-mcgOFf0kn/view",
+          "access": "original"
+        }
+      ],
       "cta": "MAPA",
       "note": "La guía entregada incluye siete páginas sobre Graphify. El repositorio público reúne la documentación del proyecto.",
       "links": [
@@ -1355,6 +1531,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -1375,6 +1553,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "WEBSITE",
       "note": "",
       "links": [
@@ -1401,6 +1581,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Guía Modo Advisor · PDF original",
+          "url": "https://drive.google.com/file/d/1l32BjPVAtYfUFB3V-qVu-RALH0WGKOrp/view",
+          "access": "original"
+        }
+      ],
       "cta": "CLAUDE",
       "note": "Agustín comparte una guía sobre el Modo Advisor de Claude Code.",
       "links": []
@@ -1421,6 +1609,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "ENCHUFE",
       "note": "",
       "links": [
@@ -1452,6 +1642,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "TUTORIAL",
       "note": "",
       "links": []
@@ -1472,6 +1664,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Enlace a Deepframe · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.dzmr8di1hqip",
+          "access": "private"
+        }
+      ],
       "cta": "DEEP",
       "note": "",
       "links": []
@@ -1492,6 +1692,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Inventario de los 25 plugins · Markdown",
+          "url": "https://docs.google.com/document/d/1CeBWWUBd7F0xFmyLSUtOi1X_P1TrSAtf/edit",
+          "access": "private"
+        }
+      ],
       "cta": "VEINTICINCO",
       "note": "Los cinco plugins del reel y los otros veinte de la guía, con sus repositorios.",
       "links": [
@@ -1648,6 +1856,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "SOFTWARE",
       "note": "",
       "links": []
@@ -1668,6 +1878,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -1688,6 +1900,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "SISTEMA",
       "note": "",
       "links": []
@@ -1708,6 +1922,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Enlace de la skill de Zak (VEXIO) · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.wkqtnqo8mgvn",
+          "access": "private"
+        }
+      ],
       "cta": "SKILL",
       "note": "",
       "links": [
@@ -1734,6 +1956,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -1754,6 +1978,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "CODEX",
       "note": "",
       "links": [
@@ -1780,6 +2006,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": false,
+      "attachments": [],
       "cta": "GLASS",
       "note": "",
       "links": [
@@ -1806,6 +2034,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "GUÍA",
       "note": "",
       "links": []
@@ -1826,6 +2056,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "ARGON",
       "note": "",
       "links": [
@@ -1852,6 +2084,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "ANDROID",
       "note": "",
       "links": [
@@ -1883,6 +2117,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "CLAUDE",
       "note": "",
       "links": [
@@ -1914,6 +2150,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -1940,6 +2178,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "CONTROL",
       "note": "",
       "links": [
@@ -1966,6 +2206,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "API",
       "note": "",
       "links": [
@@ -1992,6 +2234,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": false,
+      "attachments": [],
       "cta": "SFX",
       "note": "",
       "links": []
@@ -2012,6 +2256,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "VIDEO",
       "note": "",
       "links": []
@@ -2036,6 +2282,8 @@
         "Copy Video Style"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "STYLE",
       "note": "",
       "links": [
@@ -2070,6 +2318,8 @@
         "Claude Code"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "COPIA",
       "note": "",
       "links": [
@@ -2100,6 +2350,14 @@
         "Claude"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Enlace original de Ryan · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.iwa038lr7lq2",
+          "access": "private"
+        }
+      ],
       "cta": "FLOW",
       "note": "",
       "links": [
@@ -2129,6 +2387,14 @@
         "ECC"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Guía ARSENAL · Enlace original",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.lcpvhsdttix7",
+          "access": "private"
+        }
+      ],
       "cta": "ARSENAL",
       "note": "",
       "links": [
@@ -2161,6 +2427,8 @@
         "Lenis"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "PRETTY",
       "note": "",
       "links": [
@@ -2189,6 +2457,8 @@
         "Higgsfield"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "SHORTS",
       "note": "",
       "links": []
@@ -2212,6 +2482,8 @@
         "skill de edición"
       ],
       "status": "pago",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -2247,6 +2519,8 @@
         "hoja de ruta de agentes"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "MAPA",
       "note": "",
       "links": []
@@ -2280,6 +2554,14 @@
         "VPS"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Guía de siete herramientas · PDF",
+          "url": "https://drive.google.com/file/d/1xJFJVOsZ-fkOdc-4cjMsvPpK5AnwTBx_/view",
+          "access": "private"
+        }
+      ],
       "cta": "CLAUDE",
       "note": "",
       "links": [
@@ -2313,6 +2595,8 @@
         "Semrush"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "NEGOCIO",
       "note": "",
       "links": []
@@ -2338,6 +2622,8 @@
         "edición de video con IA"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -2361,6 +2647,8 @@
         "interfaces de accesibilidad"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "AGENTE",
       "note": "",
       "links": [
@@ -2390,6 +2678,8 @@
         "Higgsfield"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "MAGI",
       "note": "",
       "links": [
@@ -2416,6 +2706,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "nixx",
       "note": "",
       "links": []
@@ -2440,6 +2732,8 @@
         "Android"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "PANEL",
       "note": "",
       "links": [
@@ -2471,6 +2765,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": false,
+      "attachments": [],
       "cta": "WORK",
       "note": "",
       "links": []
@@ -2495,6 +2791,8 @@
         "vibe coding"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "AUDITORIA",
       "note": "",
       "links": []
@@ -2515,6 +2813,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "REPO",
       "note": "",
       "links": [
@@ -2546,6 +2846,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -2569,6 +2871,8 @@
         "skill de edición"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -2597,6 +2901,8 @@
         "Claude Code"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "CAPTIONS",
       "note": "",
       "links": []
@@ -2620,6 +2926,8 @@
         "skill de edición"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -2650,6 +2958,14 @@
         "Premiere Pro"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Ficha de la guía de edición · Markdown",
+          "url": "https://docs.google.com/document/d/1AHTUKjowZ1tCQ1TtTTuT7BPkaoLHdR2w/edit",
+          "access": "private"
+        }
+      ],
       "cta": "GUIA",
       "note": "",
       "links": [
@@ -2681,6 +2997,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "AI",
       "note": "",
       "links": []
@@ -2704,6 +3022,8 @@
         "skill de edición"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -2730,6 +3050,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -2753,6 +3075,8 @@
         "skill de edición"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -2779,6 +3103,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "GLASS",
       "note": "",
       "links": []
@@ -2804,6 +3130,8 @@
         "prompts web"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "Prompt",
       "note": "",
       "links": []
@@ -2827,6 +3155,8 @@
         "dynamic-word-reels"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "EDIT",
       "note": "",
       "links": [
@@ -2855,6 +3185,8 @@
         "Agentes de IA"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -2878,6 +3210,8 @@
         "Claude Code"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "DISEÑO",
       "note": "",
       "links": []
@@ -2929,6 +3263,8 @@
         "Synology NAS"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "AZUL",
       "note": "",
       "links": [
@@ -2957,6 +3293,8 @@
         "Kling Image 4.0"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "Site",
       "note": "",
       "links": []
@@ -2977,6 +3315,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "HERMES",
       "note": "",
       "links": [
@@ -3003,6 +3343,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "CODE",
       "note": "",
       "links": [
@@ -3029,6 +3371,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "CODE",
       "note": "",
       "links": []
@@ -3053,6 +3397,8 @@
         "Business Agent"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3078,6 +3424,14 @@
         "Chatterbox"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Lista de nueve repositorios · Markdown",
+          "url": "https://docs.google.com/document/d/1UW1EoZjygz0V86H00nqwTHQ5WHgdGYW-/edit",
+          "access": "private"
+        }
+      ],
       "cta": "GITHUB",
       "note": "Nueve alternativas a herramientas de generación, dictado, agenda, soporte y grabación.",
       "links": [
@@ -3156,6 +3510,8 @@
         "Unsloth"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "BIBLIOTECA",
       "note": "",
       "links": [
@@ -3187,6 +3543,8 @@
         "Antigravity"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3210,6 +3568,8 @@
         "Claude Code"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3233,6 +3593,8 @@
         "skill de diseño de Apple sin identificar"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "DISEÑO",
       "note": "",
       "links": []
@@ -3259,6 +3621,8 @@
         "Messenger"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "CRM",
       "note": "",
       "links": [
@@ -3292,6 +3656,8 @@
         "swipe actions"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3317,6 +3683,8 @@
         "Cursor"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3337,6 +3705,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Abrir los 5 enlaces originales de entrega",
+          "url": "https://docs.google.com/document/d/1hsfZpPfL_kNrqJ2L415hN3eNQot5FIGA4ZQUYL9k7Zc/edit#heading=h.obm2jj223jaw",
+          "access": "private"
+        }
+      ],
       "cta": "UI",
       "note": "",
       "links": [
@@ -3396,6 +3772,8 @@
         "LM Studio"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3416,6 +3794,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "KIMI",
       "note": "",
       "links": []
@@ -3441,6 +3821,8 @@
         "GitHub"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "COUCH",
       "note": "",
       "links": [
@@ -3472,6 +3854,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3497,6 +3881,8 @@
         "Raspberry Pi"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "TAMAGOTCHI",
       "note": "",
       "links": [
@@ -3526,6 +3912,8 @@
         "prompts de revisión"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "VIBE",
       "note": "",
       "links": []
@@ -3549,6 +3937,8 @@
         "alternativa local sin identificar"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "VOZ",
       "note": "",
       "links": [
@@ -3583,6 +3973,8 @@
         "memoria"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "JARVIS",
       "note": "",
       "links": []
@@ -3610,6 +4002,8 @@
         "API unificada"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": [
@@ -3642,6 +4036,8 @@
         "WhatsApp"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "WHATSAPP",
       "note": "",
       "links": []
@@ -3662,6 +4058,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3690,6 +4088,8 @@
         "webhooks"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "WHATSAPP",
       "note": "",
       "links": [
@@ -3729,6 +4129,8 @@
         "GitHub"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3749,6 +4151,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3769,6 +4173,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "GITHUB",
       "note": "",
       "links": [
@@ -3795,6 +4201,14 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": true,
+      "attachments": [
+        {
+          "title": "Ficha de la clase y el regalo · Markdown",
+          "url": "https://docs.google.com/document/d/1LQ2Y1THy_bQCn8PKEG1q2wvW3p04a_Uj/edit",
+          "access": "private"
+        }
+      ],
       "cta": "CLASE",
       "note": "La clase principal cubre YouTube sin cámara. El regalo es una segunda clase de miniaturas con IA.",
       "links": [
@@ -3831,6 +4245,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "CAPCUT",
       "note": "",
       "links": [
@@ -3866,6 +4282,8 @@
         "Codex"
       ],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3886,6 +4304,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3906,6 +4326,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -3926,6 +4348,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "DRIVE",
       "note": "",
       "links": [
@@ -3957,6 +4381,8 @@
         "motion blur"
       ],
       "status": "enlaces",
+      "received": true,
+      "attachments": [],
       "cta": "GPT",
       "note": "",
       "links": [
@@ -3988,6 +4414,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -4008,6 +4436,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": true,
+      "attachments": [],
       "cta": "SITE",
       "note": "Lumette muestra una biblioteca de sitios interactivos 3D. La página pública permite explorar la colección y muestra la licencia de pago.",
       "links": [
@@ -4034,6 +4464,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "pago",
+      "received": true,
+      "attachments": [],
       "cta": "WEB",
       "note": "Valladares muestra una web hecha con imágenes y videos generados en local. Idea Stack es su comunidad de pago.",
       "links": [
@@ -4060,6 +4492,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -4080,6 +4514,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -4100,6 +4536,8 @@
       "screenKind": "ocr",
       "tags": [],
       "status": "reel",
+      "received": false,
+      "attachments": [],
       "cta": "",
       "note": "",
       "links": []
@@ -4124,6 +4562,8 @@
         "Waveshare"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "agent",
       "note": "",
       "links": [
@@ -4160,6 +4600,8 @@
         "RAG"
       ],
       "status": "creador",
+      "received": false,
+      "attachments": [],
       "cta": "LOCAL",
       "note": "",
       "links": []
@@ -4186,6 +4628,8 @@
         "orca"
       ],
       "status": "enlaces",
+      "received": false,
+      "attachments": [],
       "cta": "deck",
       "note": "",
       "links": [
